@@ -1,0 +1,211 @@
+{
+  "diagrams": [
+    {
+      "folder": "Architecture",
+      "slug": "repository",
+      "title": "Overview — Digital-Twin-Pix"
+    }
+  ],
+  "docs": [
+    {
+      "folder": "Repository",
+      "slug": "projeto",
+      "source": "README.md",
+      "title": "Projeto"
+    },
+    {
+      "folder": "Repository/docs",
+      "slug": "arquitetura",
+      "source": "docs/arquitetura.md",
+      "title": "Arquitetura"
+    },
+    {
+      "folder": "Repository/docs",
+      "slug": "cenarios-experimentais",
+      "source": "docs/cenarios-experimentais.md",
+      "title": "Cenarios Experimentais"
+    },
+    {
+      "folder": "Repository/docs",
+      "slug": "componentes",
+      "source": "docs/componentes.md",
+      "title": "Componentes"
+    },
+    {
+      "folder": "Repository/docs",
+      "slug": "contexto-de-negocio",
+      "source": "docs/contexto-negocio.md",
+      "title": "Contexto de Negocio"
+    },
+    {
+      "folder": "Repository/docs",
+      "slug": "contratos-http-minimos-task-02",
+      "source": "docs/contratos-http-task-02.md",
+      "title": "Contratos HTTP Minimos - Task 02"
+    },
+    {
+      "folder": "Repository/docs",
+      "slug": "execucao-de-experimentos",
+      "source": "docs/execucao-experimentos.md",
+      "title": "Execucao de Experimentos"
+    },
+    {
+      "folder": "Repository/docs",
+      "slug": "metricas",
+      "source": "docs/metricas.md",
+      "title": "Metricas"
+    },
+    {
+      "folder": "Repository/docs",
+      "slug": "processos",
+      "source": "docs/processos.md",
+      "title": "Processos"
+    },
+    {
+      "folder": "Repository/docs",
+      "slug": "resultados",
+      "source": "docs/resultados.md",
+      "title": "Resultados"
+    },
+    {
+      "folder": "Repository/prompts",
+      "slug": "checagem-de-conformidade",
+      "source": "prompts/checagem-conformidade.md",
+      "title": "Checagem de Conformidade"
+    },
+    {
+      "folder": "Repository/prompts",
+      "slug": "executar-experimentos",
+      "source": "prompts/executar-experimentos.md",
+      "title": "Executar Experimentos"
+    },
+    {
+      "folder": "Repository/prompts",
+      "slug": "gerar-arquitetura",
+      "source": "prompts/gerar-arquitetura.md",
+      "title": "Gerar Arquitetura"
+    },
+    {
+      "folder": "Repository/prompts",
+      "slug": "implementar-componente",
+      "source": "prompts/implementar-componente.md",
+      "title": "Implementar Componente"
+    },
+    {
+      "folder": "Repository/prompts",
+      "slug": "prompt-mestre",
+      "source": "prompts/prompt-mestre.md",
+      "title": "Prompt Mestre"
+    },
+    {
+      "folder": "Repository/prompts",
+      "slug": "revisar-codigo",
+      "source": "prompts/revisar-codigo.md",
+      "title": "Revisar Codigo"
+    },
+    {
+      "folder": "Repository/results/analysis/20260406T014554Z",
+      "slug": "analise-final-dos-resultados-experimentais",
+      "source": "results/analysis/20260406T014554Z/report.md",
+      "title": "Analise Final dos Resultados Experimentais"
+    },
+    {
+      "folder": "Repository/results/analysis/20260406T014554Z",
+      "slug": "cenario-1-operacao-normal",
+      "source": "results/analysis/20260406T014554Z/scenarios/cenario-01-operacao-normal/report.md",
+      "title": "Cenario 1 - Operacao normal"
+    },
+    {
+      "folder": "Repository/results/analysis/20260406T014623Z",
+      "slug": "analise-final-dos-resultados-experimentais-2",
+      "source": "results/analysis/20260406T014623Z/report.md",
+      "title": "Analise Final dos Resultados Experimentais"
+    },
+    {
+      "folder": "Repository/results/analysis/20260406T014623Z",
+      "slug": "cenario-1-operacao-normal-2",
+      "source": "results/analysis/20260406T014623Z/scenarios/cenario-01-operacao-normal/report.md",
+      "title": "Cenario 1 - Operacao normal"
+    },
+    {
+      "folder": "Repository/results/analysis/validation-check-abs",
+      "slug": "analise-final-dos-resultados-experimentais-3",
+      "source": "results/analysis/validation-check-abs/report.md",
+      "title": "Analise Final dos Resultados Experimentais"
+    },
+    {
+      "folder": "Repository/results/analysis/validation-check-abs",
+      "slug": "cenario-1-operacao-normal-3",
+      "source": "results/analysis/validation-check-abs/scenarios/cenario-01-operacao-normal/report.md",
+      "title": "Cenario 1 - Operacao normal"
+    },
+    {
+      "folder": "Repository/results/analysis/validation-check",
+      "slug": "analise-final-dos-resultados-experimentais-4",
+      "source": "results/analysis/validation-check/report.md",
+      "title": "Analise Final dos Resultados Experimentais"
+    },
+    {
+      "folder": "Repository/results/analysis/validation-check",
+      "slug": "cenario-1-operacao-normal-4",
+      "source": "results/analysis/validation-check/scenarios/cenario-01-operacao-normal/report.md",
+      "title": "Cenario 1 - Operacao normal"
+    },
+    {
+      "folder": "Repository/tasks",
+      "slug": "task-00-regras-gerais",
+      "source": "tasks/00-regras-gerais.md",
+      "title": "Task 00 - Regras Gerais"
+    },
+    {
+      "folder": "Repository/tasks",
+      "slug": "task-01-bootstrap-repositorio",
+      "source": "tasks/01-bootstrap-repositorio.md",
+      "title": "Task 01 - Bootstrap Repositorio"
+    },
+    {
+      "folder": "Repository/tasks",
+      "slug": "task-02-fluxo-transacional-minimo",
+      "source": "tasks/02-fluxo-transacional-minimo.md",
+      "title": "Task 02 - Fluxo Transacional Minimo"
+    },
+    {
+      "folder": "Repository/tasks",
+      "slug": "task-03-observabilidade",
+      "source": "tasks/03-observabilidade.md",
+      "title": "Task 03 - Observabilidade"
+    },
+    {
+      "folder": "Repository/tasks",
+      "slug": "task-04-twin-core",
+      "source": "tasks/04-twin-core.md",
+      "title": "Task 04 - Twin Core"
+    },
+    {
+      "folder": "Repository/tasks",
+      "slug": "task-05-mitigacao",
+      "source": "tasks/05-mitigacao.md",
+      "title": "Task 05 - Mitigacao"
+    },
+    {
+      "folder": "Repository/tasks",
+      "slug": "task-06-cenarios-experimentais",
+      "source": "tasks/06-cenarios-experimentais.md",
+      "title": "Task 06 - Cenarios Experimentais"
+    },
+    {
+      "folder": "Repository/tasks",
+      "slug": "task-07-analise-de-resultados",
+      "source": "tasks/07-analise-de-resultados.md",
+      "title": "Task 07 - Analise de Resultados"
+    },
+    {
+      "folder": "Architecture",
+      "slug": "repository-architecture",
+      "title": "Architecture — Digital-Twin-Pix"
+    }
+  ],
+  "name": "Digital-Twin-Pix",
+  "sketches": [],
+  "version": 1
+}

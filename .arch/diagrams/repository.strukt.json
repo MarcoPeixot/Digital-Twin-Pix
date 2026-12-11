@@ -1,0 +1,282 @@
+{
+  "$schema": "./strukt.schema.json",
+  "version": 1,
+  "style": {
+    "direction": "down",
+    "styleMode": "plain"
+  },
+  "nodes": [
+    {
+      "id": "repo_8d811517fc4d9f",
+      "label": "argparse",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "argparse"
+    },
+    {
+      "id": "repo_4e86cdef31d045",
+      "label": "contextlib",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "contextlib"
+    },
+    {
+      "id": "repo_04b34059d20f4c",
+      "label": "csv",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "csv"
+    },
+    {
+      "id": "repo_80558938f1d193",
+      "label": "datetime",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "datetime"
+    },
+    {
+      "id": "repo_f258b2ff05e6ce",
+      "label": "enum",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "enum"
+    },
+    {
+      "id": "repo_3b6b3187aafe2d",
+      "label": "fastapi",
+      "presentation": "card",
+      "icon": "si:fastapi",
+      "tech": "FastAPI",
+      "description": "fastapi · FastAPI"
+    },
+    {
+      "id": "repo_228b92be80cca4",
+      "label": "hashlib",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "hashlib"
+    },
+    {
+      "id": "repo_6b4f96c2fb39e9",
+      "label": "httpx",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "httpx"
+    },
+    {
+      "id": "repo_ac1f18a5b5f4a6",
+      "label": "k6",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "k6"
+    },
+    {
+      "id": "repo_912efec0cf0391",
+      "label": "logging",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "logging"
+    },
+    {
+      "id": "repo_325094c193669b",
+      "label": "prometheus_client",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "prometheus_client"
+    },
+    {
+      "id": "repo_8c5967fd8486f3",
+      "label": "scripts",
+      "presentation": "card",
+      "icon": "si:python",
+      "tech": "Python",
+      "description": "scripts · scripts · Python"
+    },
+    {
+      "id": "repo_d08e1ef517564f",
+      "label": "api-gateway",
+      "presentation": "card",
+      "icon": "si:openjdk",
+      "tech": "Java · Docker",
+      "description": "api-gateway · services/api-gateway · Java · Docker"
+    },
+    {
+      "id": "repo_5ea8d3832eb84c",
+      "label": "digital-twin",
+      "presentation": "card",
+      "icon": "si:fastapi",
+      "tech": "FastAPI · Python",
+      "description": "digital-twin · services/digital-twin · FastAPI · Python · Docker"
+    },
+    {
+      "id": "repo_2fcd34cef6857e",
+      "label": "directory",
+      "presentation": "card",
+      "icon": "si:openjdk",
+      "tech": "Java · Docker",
+      "description": "directory · services/directory · Java · Docker"
+    },
+    {
+      "id": "repo_81b842e84ca987",
+      "label": "processing-core",
+      "presentation": "card",
+      "icon": "si:openjdk",
+      "tech": "Java · Docker",
+      "description": "processing-core · services/processing-core · Java · Docker"
+    },
+    {
+      "id": "repo_020e343a635897",
+      "label": "socket",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "socket"
+    },
+    {
+      "id": "repo_85405a409970fd",
+      "label": "starlette",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "starlette"
+    },
+    {
+      "id": "repo_72f088cd3e751b",
+      "label": "subprocess",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "subprocess"
+    },
+    {
+      "id": "repo_b6e874a3c0512e",
+      "label": "tempfile",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "tempfile"
+    },
+    {
+      "id": "repo_842edb2cdf4821",
+      "label": "time",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "time"
+    },
+    {
+      "id": "repo_f9d35d43770d39",
+      "label": "tools",
+      "presentation": "card",
+      "icon": "si:javascript",
+      "tech": "JavaScript",
+      "description": "tools · tools · JavaScript"
+    },
+    {
+      "id": "repo_face2e61d73540",
+      "label": "urllib",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "urllib"
+    },
+    {
+      "id": "repo_9c10246fbced5f",
+      "label": "uuid",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "uuid"
+    }
+  ],
+  "connections": [
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_020e343a635897",
+      "label": "imports"
+    },
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_04b34059d20f4c",
+      "label": "imports"
+    },
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_228b92be80cca4",
+      "label": "imports"
+    },
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_72f088cd3e751b",
+      "label": "imports"
+    },
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_80558938f1d193",
+      "label": "imports"
+    },
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_842edb2cdf4821",
+      "label": "imports"
+    },
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_8d811517fc4d9f",
+      "label": "imports"
+    },
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_9c10246fbced5f",
+      "label": "imports"
+    },
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_b6e874a3c0512e",
+      "label": "imports"
+    },
+    {
+      "from": "repo_8c5967fd8486f3",
+      "to": "repo_face2e61d73540",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_325094c193669b",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_3b6b3187aafe2d",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_4e86cdef31d045",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_6b4f96c2fb39e9",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_80558938f1d193",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_85405a409970fd",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_912efec0cf0391",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_f258b2ff05e6ce",
+      "label": "imports"
+    },
+    {
+      "from": "repo_f9d35d43770d39",
+      "to": "repo_ac1f18a5b5f4a6",
+      "label": "imports"
+    }
+  ]
+}

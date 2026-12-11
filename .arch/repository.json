@@ -1,0 +1,13 @@
+{
+  "ai": true,
+  "diagram": "repository",
+  "exclude": [],
+  "include": [
+    "**/*"
+  ],
+  "locale": "en",
+  "maxAiCalls": 20,
+  "maxBytes": 20000000,
+  "maxFiles": 20000,
+  "version": 1
+}
