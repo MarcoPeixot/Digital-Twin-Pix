@@ -1,0 +1,53 @@
+# Digital-Twin-Pix
+
+> Arquitetura do workspace “Digital-Twin-Pix” no Joinlet: 1 diagrama e 33 documentos. Comece por ARCHITECTURE.md.
+
+Os diagramas são JSON: cada item de `nodes` é um componente (com `type: "group"` e `children` para grupos) e cada item de `connections` liga `from` a `to`. As posições do desenho ficam em `.arch/diagrams/*.layout.json` e não mudam o significado. Arquivos gerados a partir de `.arch/`: não edite à mão.
+
+## Arquitetura
+
+- [ARCHITECTURE.md](ARCHITECTURE.md): todos os diagramas, com código, componentes, conexões e documentos ligados
+
+## Diagramas
+
+- [Overview — Digital-Twin-Pix](diagrams/repository.md): 24 componentes, 19 conexões
+
+## Documentos
+
+- [Projeto](../docs/projeto.md): documento do workspace
+- [Arquitetura](../docs/arquitetura.md): documento do workspace
+- [Cenarios Experimentais](../docs/cenarios-experimentais.md): documento do workspace
+- [Componentes](../docs/componentes.md): documento do workspace
+- [Contexto de Negocio](../docs/contexto-de-negocio.md): documento do workspace
+- [Contratos HTTP Minimos - Task 02](../docs/contratos-http-minimos-task-02.md): documento do workspace
+- [Execucao de Experimentos](../docs/execucao-de-experimentos.md): documento do workspace
+- [Metricas](../docs/metricas.md): documento do workspace
+- [Processos](../docs/processos.md): documento do workspace
+- [Resultados](../docs/resultados.md): documento do workspace
+- [Checagem de Conformidade](../docs/checagem-de-conformidade.md): documento do workspace
+- [Executar Experimentos](../docs/executar-experimentos.md): documento do workspace
+- [Gerar Arquitetura](../docs/gerar-arquitetura.md): documento do workspace
+- [Implementar Componente](../docs/implementar-componente.md): documento do workspace
+- [Prompt Mestre](../docs/prompt-mestre.md): documento do workspace
+- [Revisar Codigo](../docs/revisar-codigo.md): documento do workspace
+- [Analise Final dos Resultados Experimentais](../docs/analise-final-dos-resultados-experimentais.md): documento do workspace
+- [Cenario 1 - Operacao normal](../docs/cenario-1-operacao-normal.md): documento do workspace
+- [Analise Final dos Resultados Experimentais](../docs/analise-final-dos-resultados-experimentais-2.md): documento do workspace
+- [Cenario 1 - Operacao normal](../docs/cenario-1-operacao-normal-2.md): documento do workspace
+- [Analise Final dos Resultados Experimentais](../docs/analise-final-dos-resultados-experimentais-3.md): documento do workspace
+- [Cenario 1 - Operacao normal](../docs/cenario-1-operacao-normal-3.md): documento do workspace
+- [Analise Final dos Resultados Experimentais](../docs/analise-final-dos-resultados-experimentais-4.md): documento do workspace
+- [Cenario 1 - Operacao normal](../docs/cenario-1-operacao-normal-4.md): documento do workspace
+- [Task 00 - Regras Gerais](../docs/task-00-regras-gerais.md): documento do workspace
+- [Task 01 - Bootstrap Repositorio](../docs/task-01-bootstrap-repositorio.md): documento do workspace
+- [Task 02 - Fluxo Transacional Minimo](../docs/task-02-fluxo-transacional-minimo.md): documento do workspace
+- [Task 03 - Observabilidade](../docs/task-03-observabilidade.md): documento do workspace
+- [Task 04 - Twin Core](../docs/task-04-twin-core.md): documento do workspace
+- [Task 05 - Mitigacao](../docs/task-05-mitigacao.md): documento do workspace
+- [Task 06 - Cenarios Experimentais](../docs/task-06-cenarios-experimentais.md): documento do workspace
+- [Task 07 - Analise de Resultados](../docs/task-07-analise-de-resultados.md): documento do workspace
+- [Architecture — Digital-Twin-Pix](../docs/repository-architecture.md): documento do workspace
+
+## Optional
+
+- [repository.strukt.json](../diagrams/repository.strukt.json): código-fonte de “Overview — Digital-Twin-Pix”

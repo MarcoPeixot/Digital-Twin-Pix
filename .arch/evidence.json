@@ -1,0 +1,588 @@
+{
+  "repository": {
+    "edge:repo_5ea8d3832eb84c→repo_325094c193669b": [
+      {
+        "contains": "prometheus_client",
+        "line": 7,
+        "path": "services/digital-twin/main.py",
+        "snippet": "8b2ee7bd"
+      }
+    ],
+    "edge:repo_5ea8d3832eb84c→repo_3b6b3187aafe2d": [
+      {
+        "contains": "fastapi",
+        "line": 6,
+        "path": "services/digital-twin/main.py",
+        "snippet": "6e54e76a"
+      }
+    ],
+    "edge:repo_5ea8d3832eb84c→repo_4e86cdef31d045": [
+      {
+        "contains": "contextlib",
+        "line": 4,
+        "path": "services/digital-twin/main.py",
+        "snippet": "5bf81c45"
+      }
+    ],
+    "edge:repo_5ea8d3832eb84c→repo_6b4f96c2fb39e9": [
+      {
+        "contains": "httpx",
+        "line": 5,
+        "path": "services/digital-twin/metrics_collector.py",
+        "snippet": "ae2aa8ba"
+      }
+    ],
+    "edge:repo_5ea8d3832eb84c→repo_80558938f1d193": [
+      {
+        "contains": "datetime",
+        "line": 3,
+        "path": "services/digital-twin/health_engine.py",
+        "snippet": "db1a32b3"
+      }
+    ],
+    "edge:repo_5ea8d3832eb84c→repo_85405a409970fd": [
+      {
+        "contains": "starlette.responses",
+        "line": 8,
+        "path": "services/digital-twin/main.py",
+        "snippet": "2ea0f2a8"
+      }
+    ],
+    "edge:repo_5ea8d3832eb84c→repo_912efec0cf0391": [
+      {
+        "contains": "logging",
+        "line": 1,
+        "path": "services/digital-twin/health_engine.py",
+        "snippet": "9426797d"
+      }
+    ],
+    "edge:repo_5ea8d3832eb84c→repo_f258b2ff05e6ce": [
+      {
+        "contains": "enum",
+        "line": 5,
+        "path": "services/digital-twin/mitigation.py",
+        "snippet": "3ac64cd9"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_020e343a635897": [
+      {
+        "contains": "socket",
+        "line": 6,
+        "path": "scripts/run_experiment.py",
+        "snippet": "44cdd6fc"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_04b34059d20f4c": [
+      {
+        "contains": "csv",
+        "line": 3,
+        "path": "scripts/analyze_results.py",
+        "snippet": "45362a6d"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_228b92be80cca4": [
+      {
+        "contains": "hashlib",
+        "line": 3,
+        "path": "scripts/run_experiment.py",
+        "snippet": "093ad5f6"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_72f088cd3e751b": [
+      {
+        "contains": "subprocess",
+        "line": 7,
+        "path": "scripts/run_experiment.py",
+        "snippet": "c5b4d9b3"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_80558938f1d193": [
+      {
+        "contains": "datetime",
+        "line": 7,
+        "path": "scripts/analyze_results.py",
+        "snippet": "1303bba2"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_842edb2cdf4821": [
+      {
+        "contains": "time",
+        "line": 10,
+        "path": "scripts/run_experiment.py",
+        "snippet": "38c052c8"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_8d811517fc4d9f": [
+      {
+        "contains": "argparse",
+        "line": 2,
+        "path": "scripts/analyze_results.py",
+        "snippet": "13595222"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_9c10246fbced5f": [
+      {
+        "contains": "uuid",
+        "line": 13,
+        "path": "scripts/run_experiment.py",
+        "snippet": "a7c2334f"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_b6e874a3c0512e": [
+      {
+        "contains": "tempfile",
+        "line": 9,
+        "path": "scripts/run_experiment.py",
+        "snippet": "7f7611fc"
+      }
+    ],
+    "edge:repo_8c5967fd8486f3→repo_face2e61d73540": [
+      {
+        "contains": "urllib.parse",
+        "line": 11,
+        "path": "scripts/run_experiment.py",
+        "snippet": "47756c3f"
+      }
+    ],
+    "edge:repo_f9d35d43770d39→repo_ac1f18a5b5f4a6": [
+      {
+        "contains": "'k6/http'",
+        "line": 1,
+        "path": "tools/load-generator/script.js",
+        "snippet": "0966776a"
+      }
+    ],
+    "repo_020e343a635897": [
+      {
+        "contains": "socket",
+        "line": 6,
+        "path": "scripts/run_experiment.py",
+        "snippet": "44cdd6fc"
+      }
+    ],
+    "repo_04b34059d20f4c": [
+      {
+        "contains": "csv",
+        "line": 3,
+        "path": "scripts/analyze_results.py",
+        "snippet": "45362a6d"
+      }
+    ],
+    "repo_228b92be80cca4": [
+      {
+        "contains": "hashlib",
+        "line": 3,
+        "path": "scripts/run_experiment.py",
+        "snippet": "093ad5f6"
+      }
+    ],
+    "repo_2fcd34cef6857e": [
+      {
+        "contains": "FROM eclipse-temurin:21-jdk-alpine AS build",
+        "line": 1,
+        "path": "services/directory/Dockerfile",
+        "snippet": "7da5da4e"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.directory;",
+        "line": 1,
+        "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryApplication.java",
+        "snippet": "e977ed6d"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.directory;",
+        "line": 1,
+        "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryExperimentSettings.java",
+        "snippet": "e977ed6d"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.directory;",
+        "line": 1,
+        "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/HealthController.java",
+        "snippet": "e977ed6d"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.directory;",
+        "line": 1,
+        "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java",
+        "snippet": "e977ed6d"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.directory;",
+        "line": 1,
+        "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyLookupResponse.java",
+        "snippet": "e977ed6d"
+      }
+    ],
+    "repo_325094c193669b": [
+      {
+        "contains": "prometheus_client",
+        "line": 7,
+        "path": "services/digital-twin/main.py",
+        "snippet": "8b2ee7bd"
+      }
+    ],
+    "repo_3b6b3187aafe2d": [
+      {
+        "contains": "fastapi",
+        "line": 6,
+        "path": "services/digital-twin/main.py",
+        "snippet": "6e54e76a"
+      }
+    ],
+    "repo_4e86cdef31d045": [
+      {
+        "contains": "contextlib",
+        "line": 4,
+        "path": "services/digital-twin/main.py",
+        "snippet": "5bf81c45"
+      }
+    ],
+    "repo_5ea8d3832eb84c": [
+      {
+        "contains": "from collections import deque",
+        "line": 1,
+        "path": "services/digital-twin/alert_store.py",
+        "snippet": "4827e155"
+      },
+      {
+        "contains": "FROM python:3.12-slim",
+        "line": 1,
+        "path": "services/digital-twin/Dockerfile",
+        "snippet": "8380dc03"
+      },
+      {
+        "contains": "import logging",
+        "line": 1,
+        "path": "services/digital-twin/health_engine.py",
+        "snippet": "9426797d"
+      },
+      {
+        "contains": "import asyncio",
+        "line": 1,
+        "path": "services/digital-twin/main.py",
+        "snippet": "7860ef5e"
+      },
+      {
+        "contains": "fastapi",
+        "line": 6,
+        "path": "services/digital-twin/main.py",
+        "snippet": "6e54e76a"
+      },
+      {
+        "contains": "import logging",
+        "line": 1,
+        "path": "services/digital-twin/metrics_collector.py",
+        "snippet": "fe74a7eb"
+      },
+      {
+        "contains": "import logging",
+        "line": 1,
+        "path": "services/digital-twin/mitigation.py",
+        "snippet": "9426797d"
+      },
+      {
+        "contains": "from dataclasses import dataclass, field",
+        "line": 1,
+        "path": "services/digital-twin/models.py",
+        "snippet": "100be844"
+      }
+    ],
+    "repo_6b4f96c2fb39e9": [
+      {
+        "contains": "httpx",
+        "line": 5,
+        "path": "services/digital-twin/metrics_collector.py",
+        "snippet": "ae2aa8ba"
+      }
+    ],
+    "repo_72f088cd3e751b": [
+      {
+        "contains": "subprocess",
+        "line": 7,
+        "path": "scripts/run_experiment.py",
+        "snippet": "c5b4d9b3"
+      }
+    ],
+    "repo_80558938f1d193": [
+      {
+        "contains": "datetime",
+        "line": 7,
+        "path": "scripts/analyze_results.py",
+        "snippet": "1303bba2"
+      },
+      {
+        "contains": "datetime",
+        "line": 14,
+        "path": "scripts/run_experiment.py",
+        "snippet": "aaca9519"
+      },
+      {
+        "contains": "datetime",
+        "line": 3,
+        "path": "services/digital-twin/health_engine.py",
+        "snippet": "db1a32b3"
+      },
+      {
+        "contains": "datetime",
+        "line": 2,
+        "path": "services/digital-twin/metrics_collector.py",
+        "snippet": "94edffc1"
+      },
+      {
+        "contains": "datetime",
+        "line": 3,
+        "path": "services/digital-twin/mitigation.py",
+        "snippet": "00b5fbb4"
+      },
+      {
+        "contains": "datetime",
+        "line": 2,
+        "path": "services/digital-twin/models.py",
+        "snippet": "a22a62cd"
+      }
+    ],
+    "repo_81b842e84ca987": [
+      {
+        "contains": "FROM eclipse-temurin:21-jdk-alpine AS build",
+        "line": 1,
+        "path": "services/processing-core/Dockerfile",
+        "snippet": "7da5da4e"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.processingcore;",
+        "line": 1,
+        "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/HealthController.java",
+        "snippet": "9a6383d0"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.processingcore;",
+        "line": 1,
+        "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingCoreApplication.java",
+        "snippet": "9a6383d0"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.processingcore;",
+        "line": 1,
+        "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingExperimentSettings.java",
+        "snippet": "9a6383d0"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.processingcore;",
+        "line": 1,
+        "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessRequest.java",
+        "snippet": "9a6383d0"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.processingcore;",
+        "line": 1,
+        "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessResponse.java",
+        "snippet": "9a6383d0"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.processingcore;",
+        "line": 1,
+        "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/Transaction.java",
+        "snippet": "9a6383d0"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.processingcore;",
+        "line": 1,
+        "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java",
+        "snippet": "9a6383d0"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.processingcore;",
+        "line": 1,
+        "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionRepository.java",
+        "snippet": "9a6383d0"
+      }
+    ],
+    "repo_842edb2cdf4821": [
+      {
+        "contains": "time",
+        "line": 10,
+        "path": "scripts/run_experiment.py",
+        "snippet": "38c052c8"
+      }
+    ],
+    "repo_85405a409970fd": [
+      {
+        "contains": "starlette.responses",
+        "line": 8,
+        "path": "services/digital-twin/main.py",
+        "snippet": "2ea0f2a8"
+      }
+    ],
+    "repo_8c5967fd8486f3": [
+      {
+        "contains": "#!/usr/bin/env python3",
+        "line": 1,
+        "path": "scripts/analyze_results.py",
+        "snippet": "e3f9d45f"
+      },
+      {
+        "contains": "#!/usr/bin/env python3",
+        "line": 1,
+        "path": "scripts/compare_runs.py",
+        "snippet": "e3f9d45f"
+      },
+      {
+        "contains": "#!/usr/bin/env python3",
+        "line": 1,
+        "path": "scripts/run_experiment.py",
+        "snippet": "e3f9d45f"
+      }
+    ],
+    "repo_8d811517fc4d9f": [
+      {
+        "contains": "argparse",
+        "line": 2,
+        "path": "scripts/analyze_results.py",
+        "snippet": "13595222"
+      },
+      {
+        "contains": "argparse",
+        "line": 2,
+        "path": "scripts/compare_runs.py",
+        "snippet": "87607efc"
+      },
+      {
+        "contains": "argparse",
+        "line": 2,
+        "path": "scripts/run_experiment.py",
+        "snippet": "ce129b25"
+      }
+    ],
+    "repo_912efec0cf0391": [
+      {
+        "contains": "logging",
+        "line": 1,
+        "path": "services/digital-twin/health_engine.py",
+        "snippet": "9426797d"
+      },
+      {
+        "contains": "logging",
+        "line": 2,
+        "path": "services/digital-twin/main.py",
+        "snippet": "df4a102d"
+      },
+      {
+        "contains": "logging",
+        "line": 1,
+        "path": "services/digital-twin/metrics_collector.py",
+        "snippet": "fe74a7eb"
+      },
+      {
+        "contains": "logging",
+        "line": 1,
+        "path": "services/digital-twin/mitigation.py",
+        "snippet": "9426797d"
+      }
+    ],
+    "repo_9c10246fbced5f": [
+      {
+        "contains": "uuid",
+        "line": 13,
+        "path": "scripts/run_experiment.py",
+        "snippet": "a7c2334f"
+      }
+    ],
+    "repo_ac1f18a5b5f4a6": [
+      {
+        "contains": "'k6/http'",
+        "line": 1,
+        "path": "tools/load-generator/script.js",
+        "snippet": "0966776a"
+      },
+      {
+        "contains": "'k6'",
+        "line": 2,
+        "path": "tools/load-generator/script.js",
+        "snippet": "de79b798"
+      }
+    ],
+    "repo_b6e874a3c0512e": [
+      {
+        "contains": "tempfile",
+        "line": 9,
+        "path": "scripts/run_experiment.py",
+        "snippet": "7f7611fc"
+      }
+    ],
+    "repo_d08e1ef517564f": [
+      {
+        "contains": "FROM eclipse-temurin:21-jdk-alpine AS build",
+        "line": 1,
+        "path": "services/api-gateway/Dockerfile",
+        "snippet": "7da5da4e"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.apigateway;",
+        "line": 1,
+        "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/ApiGatewayApplication.java",
+        "snippet": "e2f926ce"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.apigateway;",
+        "line": 1,
+        "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/HealthController.java",
+        "snippet": "e2f926ce"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.apigateway;",
+        "line": 1,
+        "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java",
+        "snippet": "e2f926ce"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.apigateway;",
+        "line": 1,
+        "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionRequest.java",
+        "snippet": "e2f926ce"
+      },
+      {
+        "contains": "package br.ufrj.cos.twin.apigateway;",
+        "line": 1,
+        "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionResponse.java",
+        "snippet": "e2f926ce"
+      }
+    ],
+    "repo_f258b2ff05e6ce": [
+      {
+        "contains": "enum",
+        "line": 5,
+        "path": "services/digital-twin/mitigation.py",
+        "snippet": "3ac64cd9"
+      },
+      {
+        "contains": "enum",
+        "line": 3,
+        "path": "services/digital-twin/models.py",
+        "snippet": "10751df0"
+      }
+    ],
+    "repo_f9d35d43770d39": [
+      {
+        "contains": "import http from 'k6/http';",
+        "line": 1,
+        "path": "tools/load-generator/script.js",
+        "snippet": "0966776a"
+      }
+    ],
+    "repo_face2e61d73540": [
+      {
+        "contains": "urllib.parse",
+        "line": 11,
+        "path": "scripts/run_experiment.py",
+        "snippet": "47756c3f"
+      },
+      {
+        "contains": "urllib.request",
+        "line": 12,
+        "path": "scripts/run_experiment.py",
+        "snippet": "7dfda1b5"
+      }
+    ]
+  }
+}

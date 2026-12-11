@@ -1,0 +1,1382 @@
+{
+  "base": {
+    "$schema": "./strukt.schema.json",
+    "connections": [
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_020e343a635897"
+      },
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_04b34059d20f4c"
+      },
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_228b92be80cca4"
+      },
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_72f088cd3e751b"
+      },
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_80558938f1d193"
+      },
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_842edb2cdf4821"
+      },
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_8d811517fc4d9f"
+      },
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_9c10246fbced5f"
+      },
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_b6e874a3c0512e"
+      },
+      {
+        "from": "repo_8c5967fd8486f3",
+        "label": "imports",
+        "to": "repo_face2e61d73540"
+      },
+      {
+        "from": "repo_5ea8d3832eb84c",
+        "label": "imports",
+        "to": "repo_325094c193669b"
+      },
+      {
+        "from": "repo_5ea8d3832eb84c",
+        "label": "imports",
+        "to": "repo_3b6b3187aafe2d"
+      },
+      {
+        "from": "repo_5ea8d3832eb84c",
+        "label": "imports",
+        "to": "repo_4e86cdef31d045"
+      },
+      {
+        "from": "repo_5ea8d3832eb84c",
+        "label": "imports",
+        "to": "repo_6b4f96c2fb39e9"
+      },
+      {
+        "from": "repo_5ea8d3832eb84c",
+        "label": "imports",
+        "to": "repo_80558938f1d193"
+      },
+      {
+        "from": "repo_5ea8d3832eb84c",
+        "label": "imports",
+        "to": "repo_85405a409970fd"
+      },
+      {
+        "from": "repo_5ea8d3832eb84c",
+        "label": "imports",
+        "to": "repo_912efec0cf0391"
+      },
+      {
+        "from": "repo_5ea8d3832eb84c",
+        "label": "imports",
+        "to": "repo_f258b2ff05e6ce"
+      },
+      {
+        "from": "repo_f9d35d43770d39",
+        "label": "imports",
+        "to": "repo_ac1f18a5b5f4a6"
+      }
+    ],
+    "nodes": [
+      {
+        "description": "argparse",
+        "icon": "plug",
+        "id": "repo_8d811517fc4d9f",
+        "label": "argparse",
+        "presentation": "card"
+      },
+      {
+        "description": "contextlib",
+        "icon": "plug",
+        "id": "repo_4e86cdef31d045",
+        "label": "contextlib",
+        "presentation": "card"
+      },
+      {
+        "description": "csv",
+        "icon": "plug",
+        "id": "repo_04b34059d20f4c",
+        "label": "csv",
+        "presentation": "card"
+      },
+      {
+        "description": "datetime",
+        "icon": "plug",
+        "id": "repo_80558938f1d193",
+        "label": "datetime",
+        "presentation": "card"
+      },
+      {
+        "description": "enum",
+        "icon": "plug",
+        "id": "repo_f258b2ff05e6ce",
+        "label": "enum",
+        "presentation": "card"
+      },
+      {
+        "description": "fastapi · FastAPI",
+        "icon": "si:fastapi",
+        "id": "repo_3b6b3187aafe2d",
+        "label": "fastapi",
+        "presentation": "card",
+        "tech": "FastAPI"
+      },
+      {
+        "description": "hashlib",
+        "icon": "plug",
+        "id": "repo_228b92be80cca4",
+        "label": "hashlib",
+        "presentation": "card"
+      },
+      {
+        "description": "httpx",
+        "icon": "plug",
+        "id": "repo_6b4f96c2fb39e9",
+        "label": "httpx",
+        "presentation": "card"
+      },
+      {
+        "description": "k6",
+        "icon": "plug",
+        "id": "repo_ac1f18a5b5f4a6",
+        "label": "k6",
+        "presentation": "card"
+      },
+      {
+        "description": "logging",
+        "icon": "plug",
+        "id": "repo_912efec0cf0391",
+        "label": "logging",
+        "presentation": "card"
+      },
+      {
+        "description": "prometheus_client",
+        "icon": "plug",
+        "id": "repo_325094c193669b",
+        "label": "prometheus_client",
+        "presentation": "card"
+      },
+      {
+        "description": "scripts · scripts · Python",
+        "icon": "si:python",
+        "id": "repo_8c5967fd8486f3",
+        "label": "scripts",
+        "presentation": "card",
+        "tech": "Python"
+      },
+      {
+        "description": "api-gateway · services/api-gateway · Java · Docker",
+        "icon": "si:openjdk",
+        "id": "repo_d08e1ef517564f",
+        "label": "api-gateway",
+        "presentation": "card",
+        "tech": "Java · Docker"
+      },
+      {
+        "description": "digital-twin · services/digital-twin · FastAPI · Python · Docker",
+        "icon": "si:fastapi",
+        "id": "repo_5ea8d3832eb84c",
+        "label": "digital-twin",
+        "presentation": "card",
+        "tech": "FastAPI · Python"
+      },
+      {
+        "description": "directory · services/directory · Java · Docker",
+        "icon": "si:openjdk",
+        "id": "repo_2fcd34cef6857e",
+        "label": "directory",
+        "presentation": "card",
+        "tech": "Java · Docker"
+      },
+      {
+        "description": "processing-core · services/processing-core · Java · Docker",
+        "icon": "si:openjdk",
+        "id": "repo_81b842e84ca987",
+        "label": "processing-core",
+        "presentation": "card",
+        "tech": "Java · Docker"
+      },
+      {
+        "description": "socket",
+        "icon": "plug",
+        "id": "repo_020e343a635897",
+        "label": "socket",
+        "presentation": "card"
+      },
+      {
+        "description": "starlette",
+        "icon": "plug",
+        "id": "repo_85405a409970fd",
+        "label": "starlette",
+        "presentation": "card"
+      },
+      {
+        "description": "subprocess",
+        "icon": "plug",
+        "id": "repo_72f088cd3e751b",
+        "label": "subprocess",
+        "presentation": "card"
+      },
+      {
+        "description": "tempfile",
+        "icon": "plug",
+        "id": "repo_b6e874a3c0512e",
+        "label": "tempfile",
+        "presentation": "card"
+      },
+      {
+        "description": "time",
+        "icon": "plug",
+        "id": "repo_842edb2cdf4821",
+        "label": "time",
+        "presentation": "card"
+      },
+      {
+        "description": "tools · tools · JavaScript",
+        "icon": "si:javascript",
+        "id": "repo_f9d35d43770d39",
+        "label": "tools",
+        "presentation": "card",
+        "tech": "JavaScript"
+      },
+      {
+        "description": "urllib",
+        "icon": "plug",
+        "id": "repo_face2e61d73540",
+        "label": "urllib",
+        "presentation": "card"
+      },
+      {
+        "description": "uuid",
+        "icon": "plug",
+        "id": "repo_9c10246fbced5f",
+        "label": "uuid",
+        "presentation": "card"
+      }
+    ],
+    "style": {
+      "direction": "down",
+      "styleMode": "plain"
+    },
+    "version": 1
+  },
+  "diagram": "repository",
+  "document": {
+    "slug": "repository-architecture",
+    "text": "# Architecture — Digital-Twin-Pix\n\nGenerated automatically by Joinlet from repository manifests, imports and documents. Semantic coverage is partial; review inferred behavior.\n\n## Project context\n\nMVP academico de gêmeo digital para monitoramento e mitigacao de degradacao operacional em sistema transacional inspirado no ecossistema do Pix.\n\nDemonstrar, em ambiente experimental reproduzivel, como um gêmeo digital pode observar o estado operacional de um sistema sob pico de carga, detectar risco e recomendar ou aplicar mitigacao.\n\nSource: `README.md`\n\n## Modules\n\n- directory — `services/directory`\n- digital-twin — `services/digital-twin`\n- processing-core — `services/processing-core`\n- scripts — `scripts`\n- api-gateway — `services/api-gateway`\n- tools — `tools`\n\n## Detected technologies\n\nIdentified from module manifests, imports and file types. The icon highlights the primary technology; data dependencies do not prove that a deployed service exists.\n\n### scripts — `scripts`\n\n- **Python** (icon): `scripts/analyze_results.py:1`, `scripts/compare_runs.py:1`, `scripts/run_experiment.py:1`\n\n### api-gateway — `services/api-gateway`\n\n- **Java** (icon): `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/ApiGatewayApplication.java:1`, `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/HealthController.java:1`, `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:1`, `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionRequest.java:1`, `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionResponse.java:1`\n- **Docker**: `services/api-gateway/Dockerfile:1`\n\n### digital-twin — `services/digital-twin`\n\n- **FastAPI** (icon): `services/digital-twin/main.py:6`\n- **Python**: `services/digital-twin/alert_store.py:1`, `services/digital-twin/health_engine.py:1`, `services/digital-twin/main.py:1`, `services/digital-twin/metrics_collector.py:1`, `services/digital-twin/mitigation.py:1`\n- **Docker**: `services/digital-twin/Dockerfile:1`\n\n### directory — `services/directory`\n\n- **Java** (icon): `services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryApplication.java:1`, `services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryExperimentSettings.java:1`, `services/directory/src/main/java/br/ufrj/cos/twin/directory/HealthController.java:1`, `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:1`, `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyLookupResponse.java:1`\n- **Docker**: `services/directory/Dockerfile:1`\n\n### processing-core — `services/processing-core`\n\n- **Java** (icon): `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/HealthController.java:1`, `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingCoreApplication.java:1`, `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingExperimentSettings.java:1`, `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessRequest.java:1`, `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessResponse.java:1`\n- **Docker**: `services/processing-core/Dockerfile:1`\n\n### tools — `tools`\n\n- **JavaScript** (icon): `tools/load-generator/script.js:1`\n\n## Dependencies by module\n\nStatic code import relationships. A library alone does not establish an architectural service. Type-only, test, fixture and build imports are outside the main map and listed separately below.\n\n### scripts\n\n`scripts`\n\n#### Production (static imports)\n\n- argparse — `scripts/analyze_results.py:2`\n- csv — `scripts/analyze_results.py:3`\n- datetime — `scripts/analyze_results.py:7`\n- hashlib — `scripts/run_experiment.py:3`\n- socket — `scripts/run_experiment.py:6`\n- subprocess — `scripts/run_experiment.py:7`\n- tempfile — `scripts/run_experiment.py:9`\n- time — `scripts/run_experiment.py:10`\n- urllib — `scripts/run_experiment.py:11`\n- uuid — `scripts/run_experiment.py:13`\n\n### api-gateway\n\n`services/api-gateway`\n\nNo recognized imports outside the module.\n\n#### Unresolved references\n\n- org.springframework.boot.SpringApplication — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/ApiGatewayApplication.java:3`\n- org.springframework.boot.autoconfigure.SpringBootApplication — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/ApiGatewayApplication.java:4`\n- org.springframework.web.bind.annotation.GetMapping — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/HealthController.java:3`\n- org.springframework.web.bind.annotation.RestController — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/HealthController.java:4`\n- java.util.Map — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/HealthController.java:5`\n- io.micrometer.core.instrument.Counter — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:3`\n- io.micrometer.core.instrument.MeterRegistry — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:4`\n- io.micrometer.core.instrument.Timer — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:5`\n- org.slf4j.Logger — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:6`\n- org.slf4j.LoggerFactory — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:7`\n- org.springframework.beans.factory.annotation.Value — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:8`\n- org.springframework.http.ResponseEntity — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:9`\n- org.springframework.web.bind.annotation.PostMapping — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:10`\n- org.springframework.web.bind.annotation.RequestBody — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:11`\n- org.springframework.web.bind.annotation.RestController — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:12`\n- org.springframework.web.client.RestClient — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:13`\n- org.springframework.web.client.RestClientResponseException — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:14`\n- java.util.Map — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java:16`\n- java.math.BigDecimal — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionRequest.java:3`\n- java.math.BigDecimal — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionResponse.java:3`\n- java.time.Instant — `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionResponse.java:4`\n\n### digital-twin\n\n`services/digital-twin`\n\n#### Production (static imports)\n\n- contextlib — `services/digital-twin/main.py:4`\n- datetime — `services/digital-twin/health_engine.py:3`\n- enum — `services/digital-twin/mitigation.py:5`\n- fastapi — `services/digital-twin/main.py:6`\n- httpx — `services/digital-twin/metrics_collector.py:5`\n- logging — `services/digital-twin/health_engine.py:1`\n- prometheus_client — `services/digital-twin/main.py:7`\n- starlette — `services/digital-twin/main.py:8`\n\n### directory\n\n`services/directory`\n\nNo recognized imports outside the module.\n\n#### Unresolved references\n\n- org.springframework.boot.SpringApplication — `services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryApplication.java:3`\n- org.springframework.boot.autoconfigure.SpringBootApplication — `services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryApplication.java:4`\n- org.springframework.beans.factory.annotation.Value — `services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryExperimentSettings.java:3`\n- org.springframework.stereotype.Component — `services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryExperimentSettings.java:4`\n- org.springframework.web.bind.annotation.GetMapping — `services/directory/src/main/java/br/ufrj/cos/twin/directory/HealthController.java:3`\n- org.springframework.web.bind.annotation.RestController — `services/directory/src/main/java/br/ufrj/cos/twin/directory/HealthController.java:4`\n- java.util.Map — `services/directory/src/main/java/br/ufrj/cos/twin/directory/HealthController.java:5`\n- io.micrometer.core.instrument.Counter — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:3`\n- io.micrometer.core.instrument.MeterRegistry — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:4`\n- io.micrometer.core.instrument.Timer — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:5`\n- org.slf4j.Logger — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:6`\n- org.slf4j.LoggerFactory — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:7`\n- org.springframework.http.ResponseEntity — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:8`\n- org.springframework.web.bind.annotation.GetMapping — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:9`\n- org.springframework.web.bind.annotation.PathVariable — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:10`\n- org.springframework.web.bind.annotation.RestController — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:11`\n- java.util.Map — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:13`\n- java.util.concurrent.ThreadLocalRandom — `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java:14`\n\n### processing-core\n\n`services/processing-core`\n\nNo recognized imports outside the module.\n\n#### Unresolved references\n\n- org.springframework.web.bind.annotation.GetMapping — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/HealthController.java:3`\n- org.springframework.web.bind.annotation.RestController — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/HealthController.java:4`\n- java.util.Map — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/HealthController.java:5`\n- org.springframework.boot.SpringApplication — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingCoreApplication.java:3`\n- org.springframework.boot.autoconfigure.SpringBootApplication — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingCoreApplication.java:4`\n- org.springframework.beans.factory.annotation.Value — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingExperimentSettings.java:3`\n- org.springframework.stereotype.Component — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingExperimentSettings.java:4`\n- java.math.BigDecimal — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessRequest.java:3`\n- java.math.BigDecimal — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessResponse.java:3`\n- java.time.Instant — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessResponse.java:4`\n- jakarta.persistence — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/Transaction.java:3`\n- java.math.BigDecimal — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/Transaction.java:4`\n- java.time.Instant — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/Transaction.java:5`\n- io.micrometer.core.instrument.Counter — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:3`\n- io.micrometer.core.instrument.Gauge — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:4`\n- io.micrometer.core.instrument.MeterRegistry — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:5`\n- io.micrometer.core.instrument.Timer — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:6`\n- org.slf4j.Logger — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:7`\n- org.slf4j.LoggerFactory — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:8`\n- org.springframework.http.ResponseEntity — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:9`\n- org.springframework.web.bind.annotation.PostMapping — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:10`\n- org.springframework.web.bind.annotation.RequestBody — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:11`\n- org.springframework.web.bind.annotation.RestController — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:12`\n- java.util.Map — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:14`\n- java.util.concurrent.Semaphore — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:15`\n- java.util.concurrent.ThreadLocalRandom — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:16`\n- java.util.concurrent.TimeUnit — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:17`\n- java.util.concurrent.atomic.AtomicInteger — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java:18`\n- org.springframework.data.jpa.repository.JpaRepository — `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionRepository.java:3`\n\n### tools\n\n`tools`\n\n#### Production (static imports)\n\n- k6 — `tools/load-generator/script.js:1`\n\n## Source documentation\n\n- docs/arquitetura.md\n- docs/cenarios-experimentais.md\n- docs/componentes.md\n- docs/contexto-negocio.md\n- docs/contratos-http-task-02.md\n- docs/execucao-experimentos.md\n- docs/metricas.md\n- docs/processos.md\n- docs/resultados.md\n- prompts/checagem-conformidade.md\n- prompts/executar-experimentos.md\n- prompts/gerar-arquitetura.md\n- prompts/implementar-componente.md\n- prompts/prompt-mestre.md\n- prompts/revisar-codigo.md\n- README.md\n- results/analysis/20260406T014554Z/report.md\n- results/analysis/20260406T014554Z/scenarios/cenario-01-operacao-normal/report.md\n- results/analysis/20260406T014623Z/report.md\n- results/analysis/20260406T014623Z/scenarios/cenario-01-operacao-normal/report.md\n- results/analysis/validation-check-abs/report.md\n- results/analysis/validation-check-abs/scenarios/cenario-01-operacao-normal/report.md\n- results/analysis/validation-check/report.md\n- results/analysis/validation-check/scenarios/cenario-01-operacao-normal/report.md\n- tasks/00-regras-gerais.md\n- tasks/01-bootstrap-repositorio.md\n- tasks/02-fluxo-transacional-minimo.md\n- tasks/03-observabilidade.md\n- tasks/04-twin-core.md\n- tasks/05-mitigacao.md\n- tasks/06-cenarios-experimentais.md\n- tasks/07-analise-de-resultados.md\n"
+  },
+  "evidence": {
+    "repository": {
+      "edge:repo_5ea8d3832eb84c→repo_325094c193669b": [
+        {
+          "contains": "prometheus_client",
+          "line": 7,
+          "path": "services/digital-twin/main.py",
+          "snippet": "8b2ee7bd"
+        }
+      ],
+      "edge:repo_5ea8d3832eb84c→repo_3b6b3187aafe2d": [
+        {
+          "contains": "fastapi",
+          "line": 6,
+          "path": "services/digital-twin/main.py",
+          "snippet": "6e54e76a"
+        }
+      ],
+      "edge:repo_5ea8d3832eb84c→repo_4e86cdef31d045": [
+        {
+          "contains": "contextlib",
+          "line": 4,
+          "path": "services/digital-twin/main.py",
+          "snippet": "5bf81c45"
+        }
+      ],
+      "edge:repo_5ea8d3832eb84c→repo_6b4f96c2fb39e9": [
+        {
+          "contains": "httpx",
+          "line": 5,
+          "path": "services/digital-twin/metrics_collector.py",
+          "snippet": "ae2aa8ba"
+        }
+      ],
+      "edge:repo_5ea8d3832eb84c→repo_80558938f1d193": [
+        {
+          "contains": "datetime",
+          "line": 3,
+          "path": "services/digital-twin/health_engine.py",
+          "snippet": "db1a32b3"
+        }
+      ],
+      "edge:repo_5ea8d3832eb84c→repo_85405a409970fd": [
+        {
+          "contains": "starlette.responses",
+          "line": 8,
+          "path": "services/digital-twin/main.py",
+          "snippet": "2ea0f2a8"
+        }
+      ],
+      "edge:repo_5ea8d3832eb84c→repo_912efec0cf0391": [
+        {
+          "contains": "logging",
+          "line": 1,
+          "path": "services/digital-twin/health_engine.py",
+          "snippet": "9426797d"
+        }
+      ],
+      "edge:repo_5ea8d3832eb84c→repo_f258b2ff05e6ce": [
+        {
+          "contains": "enum",
+          "line": 5,
+          "path": "services/digital-twin/mitigation.py",
+          "snippet": "3ac64cd9"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_020e343a635897": [
+        {
+          "contains": "socket",
+          "line": 6,
+          "path": "scripts/run_experiment.py",
+          "snippet": "44cdd6fc"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_04b34059d20f4c": [
+        {
+          "contains": "csv",
+          "line": 3,
+          "path": "scripts/analyze_results.py",
+          "snippet": "45362a6d"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_228b92be80cca4": [
+        {
+          "contains": "hashlib",
+          "line": 3,
+          "path": "scripts/run_experiment.py",
+          "snippet": "093ad5f6"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_72f088cd3e751b": [
+        {
+          "contains": "subprocess",
+          "line": 7,
+          "path": "scripts/run_experiment.py",
+          "snippet": "c5b4d9b3"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_80558938f1d193": [
+        {
+          "contains": "datetime",
+          "line": 7,
+          "path": "scripts/analyze_results.py",
+          "snippet": "1303bba2"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_842edb2cdf4821": [
+        {
+          "contains": "time",
+          "line": 10,
+          "path": "scripts/run_experiment.py",
+          "snippet": "38c052c8"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_8d811517fc4d9f": [
+        {
+          "contains": "argparse",
+          "line": 2,
+          "path": "scripts/analyze_results.py",
+          "snippet": "13595222"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_9c10246fbced5f": [
+        {
+          "contains": "uuid",
+          "line": 13,
+          "path": "scripts/run_experiment.py",
+          "snippet": "a7c2334f"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_b6e874a3c0512e": [
+        {
+          "contains": "tempfile",
+          "line": 9,
+          "path": "scripts/run_experiment.py",
+          "snippet": "7f7611fc"
+        }
+      ],
+      "edge:repo_8c5967fd8486f3→repo_face2e61d73540": [
+        {
+          "contains": "urllib.parse",
+          "line": 11,
+          "path": "scripts/run_experiment.py",
+          "snippet": "47756c3f"
+        }
+      ],
+      "edge:repo_f9d35d43770d39→repo_ac1f18a5b5f4a6": [
+        {
+          "contains": "'k6/http'",
+          "line": 1,
+          "path": "tools/load-generator/script.js",
+          "snippet": "0966776a"
+        }
+      ],
+      "repo_020e343a635897": [
+        {
+          "contains": "socket",
+          "line": 6,
+          "path": "scripts/run_experiment.py",
+          "snippet": "44cdd6fc"
+        }
+      ],
+      "repo_04b34059d20f4c": [
+        {
+          "contains": "csv",
+          "line": 3,
+          "path": "scripts/analyze_results.py",
+          "snippet": "45362a6d"
+        }
+      ],
+      "repo_228b92be80cca4": [
+        {
+          "contains": "hashlib",
+          "line": 3,
+          "path": "scripts/run_experiment.py",
+          "snippet": "093ad5f6"
+        }
+      ],
+      "repo_2fcd34cef6857e": [
+        {
+          "contains": "FROM eclipse-temurin:21-jdk-alpine AS build",
+          "line": 1,
+          "path": "services/directory/Dockerfile",
+          "snippet": "7da5da4e"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.directory;",
+          "line": 1,
+          "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryApplication.java",
+          "snippet": "e977ed6d"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.directory;",
+          "line": 1,
+          "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryExperimentSettings.java",
+          "snippet": "e977ed6d"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.directory;",
+          "line": 1,
+          "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/HealthController.java",
+          "snippet": "e977ed6d"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.directory;",
+          "line": 1,
+          "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java",
+          "snippet": "e977ed6d"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.directory;",
+          "line": 1,
+          "path": "services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyLookupResponse.java",
+          "snippet": "e977ed6d"
+        }
+      ],
+      "repo_325094c193669b": [
+        {
+          "contains": "prometheus_client",
+          "line": 7,
+          "path": "services/digital-twin/main.py",
+          "snippet": "8b2ee7bd"
+        }
+      ],
+      "repo_3b6b3187aafe2d": [
+        {
+          "contains": "fastapi",
+          "line": 6,
+          "path": "services/digital-twin/main.py",
+          "snippet": "6e54e76a"
+        }
+      ],
+      "repo_4e86cdef31d045": [
+        {
+          "contains": "contextlib",
+          "line": 4,
+          "path": "services/digital-twin/main.py",
+          "snippet": "5bf81c45"
+        }
+      ],
+      "repo_5ea8d3832eb84c": [
+        {
+          "contains": "from collections import deque",
+          "line": 1,
+          "path": "services/digital-twin/alert_store.py",
+          "snippet": "4827e155"
+        },
+        {
+          "contains": "FROM python:3.12-slim",
+          "line": 1,
+          "path": "services/digital-twin/Dockerfile",
+          "snippet": "8380dc03"
+        },
+        {
+          "contains": "import logging",
+          "line": 1,
+          "path": "services/digital-twin/health_engine.py",
+          "snippet": "9426797d"
+        },
+        {
+          "contains": "import asyncio",
+          "line": 1,
+          "path": "services/digital-twin/main.py",
+          "snippet": "7860ef5e"
+        },
+        {
+          "contains": "fastapi",
+          "line": 6,
+          "path": "services/digital-twin/main.py",
+          "snippet": "6e54e76a"
+        },
+        {
+          "contains": "import logging",
+          "line": 1,
+          "path": "services/digital-twin/metrics_collector.py",
+          "snippet": "fe74a7eb"
+        },
+        {
+          "contains": "import logging",
+          "line": 1,
+          "path": "services/digital-twin/mitigation.py",
+          "snippet": "9426797d"
+        },
+        {
+          "contains": "from dataclasses import dataclass, field",
+          "line": 1,
+          "path": "services/digital-twin/models.py",
+          "snippet": "100be844"
+        }
+      ],
+      "repo_6b4f96c2fb39e9": [
+        {
+          "contains": "httpx",
+          "line": 5,
+          "path": "services/digital-twin/metrics_collector.py",
+          "snippet": "ae2aa8ba"
+        }
+      ],
+      "repo_72f088cd3e751b": [
+        {
+          "contains": "subprocess",
+          "line": 7,
+          "path": "scripts/run_experiment.py",
+          "snippet": "c5b4d9b3"
+        }
+      ],
+      "repo_80558938f1d193": [
+        {
+          "contains": "datetime",
+          "line": 7,
+          "path": "scripts/analyze_results.py",
+          "snippet": "1303bba2"
+        },
+        {
+          "contains": "datetime",
+          "line": 14,
+          "path": "scripts/run_experiment.py",
+          "snippet": "aaca9519"
+        },
+        {
+          "contains": "datetime",
+          "line": 3,
+          "path": "services/digital-twin/health_engine.py",
+          "snippet": "db1a32b3"
+        },
+        {
+          "contains": "datetime",
+          "line": 2,
+          "path": "services/digital-twin/metrics_collector.py",
+          "snippet": "94edffc1"
+        },
+        {
+          "contains": "datetime",
+          "line": 3,
+          "path": "services/digital-twin/mitigation.py",
+          "snippet": "00b5fbb4"
+        },
+        {
+          "contains": "datetime",
+          "line": 2,
+          "path": "services/digital-twin/models.py",
+          "snippet": "a22a62cd"
+        }
+      ],
+      "repo_81b842e84ca987": [
+        {
+          "contains": "FROM eclipse-temurin:21-jdk-alpine AS build",
+          "line": 1,
+          "path": "services/processing-core/Dockerfile",
+          "snippet": "7da5da4e"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.processingcore;",
+          "line": 1,
+          "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/HealthController.java",
+          "snippet": "9a6383d0"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.processingcore;",
+          "line": 1,
+          "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingCoreApplication.java",
+          "snippet": "9a6383d0"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.processingcore;",
+          "line": 1,
+          "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingExperimentSettings.java",
+          "snippet": "9a6383d0"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.processingcore;",
+          "line": 1,
+          "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessRequest.java",
+          "snippet": "9a6383d0"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.processingcore;",
+          "line": 1,
+          "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessResponse.java",
+          "snippet": "9a6383d0"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.processingcore;",
+          "line": 1,
+          "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/Transaction.java",
+          "snippet": "9a6383d0"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.processingcore;",
+          "line": 1,
+          "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java",
+          "snippet": "9a6383d0"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.processingcore;",
+          "line": 1,
+          "path": "services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionRepository.java",
+          "snippet": "9a6383d0"
+        }
+      ],
+      "repo_842edb2cdf4821": [
+        {
+          "contains": "time",
+          "line": 10,
+          "path": "scripts/run_experiment.py",
+          "snippet": "38c052c8"
+        }
+      ],
+      "repo_85405a409970fd": [
+        {
+          "contains": "starlette.responses",
+          "line": 8,
+          "path": "services/digital-twin/main.py",
+          "snippet": "2ea0f2a8"
+        }
+      ],
+      "repo_8c5967fd8486f3": [
+        {
+          "contains": "#!/usr/bin/env python3",
+          "line": 1,
+          "path": "scripts/analyze_results.py",
+          "snippet": "e3f9d45f"
+        },
+        {
+          "contains": "#!/usr/bin/env python3",
+          "line": 1,
+          "path": "scripts/compare_runs.py",
+          "snippet": "e3f9d45f"
+        },
+        {
+          "contains": "#!/usr/bin/env python3",
+          "line": 1,
+          "path": "scripts/run_experiment.py",
+          "snippet": "e3f9d45f"
+        }
+      ],
+      "repo_8d811517fc4d9f": [
+        {
+          "contains": "argparse",
+          "line": 2,
+          "path": "scripts/analyze_results.py",
+          "snippet": "13595222"
+        },
+        {
+          "contains": "argparse",
+          "line": 2,
+          "path": "scripts/compare_runs.py",
+          "snippet": "87607efc"
+        },
+        {
+          "contains": "argparse",
+          "line": 2,
+          "path": "scripts/run_experiment.py",
+          "snippet": "ce129b25"
+        }
+      ],
+      "repo_912efec0cf0391": [
+        {
+          "contains": "logging",
+          "line": 1,
+          "path": "services/digital-twin/health_engine.py",
+          "snippet": "9426797d"
+        },
+        {
+          "contains": "logging",
+          "line": 2,
+          "path": "services/digital-twin/main.py",
+          "snippet": "df4a102d"
+        },
+        {
+          "contains": "logging",
+          "line": 1,
+          "path": "services/digital-twin/metrics_collector.py",
+          "snippet": "fe74a7eb"
+        },
+        {
+          "contains": "logging",
+          "line": 1,
+          "path": "services/digital-twin/mitigation.py",
+          "snippet": "9426797d"
+        }
+      ],
+      "repo_9c10246fbced5f": [
+        {
+          "contains": "uuid",
+          "line": 13,
+          "path": "scripts/run_experiment.py",
+          "snippet": "a7c2334f"
+        }
+      ],
+      "repo_ac1f18a5b5f4a6": [
+        {
+          "contains": "'k6/http'",
+          "line": 1,
+          "path": "tools/load-generator/script.js",
+          "snippet": "0966776a"
+        },
+        {
+          "contains": "'k6'",
+          "line": 2,
+          "path": "tools/load-generator/script.js",
+          "snippet": "de79b798"
+        }
+      ],
+      "repo_b6e874a3c0512e": [
+        {
+          "contains": "tempfile",
+          "line": 9,
+          "path": "scripts/run_experiment.py",
+          "snippet": "7f7611fc"
+        }
+      ],
+      "repo_d08e1ef517564f": [
+        {
+          "contains": "FROM eclipse-temurin:21-jdk-alpine AS build",
+          "line": 1,
+          "path": "services/api-gateway/Dockerfile",
+          "snippet": "7da5da4e"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.apigateway;",
+          "line": 1,
+          "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/ApiGatewayApplication.java",
+          "snippet": "e2f926ce"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.apigateway;",
+          "line": 1,
+          "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/HealthController.java",
+          "snippet": "e2f926ce"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.apigateway;",
+          "line": 1,
+          "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java",
+          "snippet": "e2f926ce"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.apigateway;",
+          "line": 1,
+          "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionRequest.java",
+          "snippet": "e2f926ce"
+        },
+        {
+          "contains": "package br.ufrj.cos.twin.apigateway;",
+          "line": 1,
+          "path": "services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionResponse.java",
+          "snippet": "e2f926ce"
+        }
+      ],
+      "repo_f258b2ff05e6ce": [
+        {
+          "contains": "enum",
+          "line": 5,
+          "path": "services/digital-twin/mitigation.py",
+          "snippet": "3ac64cd9"
+        },
+        {
+          "contains": "enum",
+          "line": 3,
+          "path": "services/digital-twin/models.py",
+          "snippet": "10751df0"
+        }
+      ],
+      "repo_f9d35d43770d39": [
+        {
+          "contains": "import http from 'k6/http';",
+          "line": 1,
+          "path": "tools/load-generator/script.js",
+          "snippet": "0966776a"
+        }
+      ],
+      "repo_face2e61d73540": [
+        {
+          "contains": "urllib.parse",
+          "line": 11,
+          "path": "scripts/run_experiment.py",
+          "snippet": "47756c3f"
+        },
+        {
+          "contains": "urllib.request",
+          "line": 12,
+          "path": "scripts/run_experiment.py",
+          "snippet": "7dfda1b5"
+        }
+      ]
+    }
+  },
+  "extractionVersion": "syntax-v1-evidence-v2",
+  "generatedLayouts": {
+    "dependencies": {
+      "edges": {},
+      "nodes": {
+        "repo_020e343a635897": {
+          "h": 84,
+          "w": 204,
+          "x": 2309,
+          "y": 288
+        },
+        "repo_04b34059d20f4c": {
+          "h": 84,
+          "w": 204,
+          "x": 2561,
+          "y": 288
+        },
+        "repo_228b92be80cca4": {
+          "h": 84,
+          "w": 204,
+          "x": 2813,
+          "y": 288
+        },
+        "repo_2fcd34cef6857e": {
+          "h": 84,
+          "w": 204,
+          "x": 604,
+          "y": 2
+        },
+        "repo_325094c193669b": {
+          "h": 84,
+          "w": 245,
+          "x": 252,
+          "y": 288
+        },
+        "repo_3b6b3187aafe2d": {
+          "h": 84,
+          "w": 204,
+          "x": 545,
+          "y": 288
+        },
+        "repo_4e86cdef31d045": {
+          "h": 84,
+          "w": 204,
+          "x": 797,
+          "y": 288
+        },
+        "repo_5ea8d3832eb84c": {
+          "h": 88,
+          "w": 204,
+          "x": 352,
+          "y": 0
+        },
+        "repo_6b4f96c2fb39e9": {
+          "h": 84,
+          "w": 204,
+          "x": 1049,
+          "y": 288
+        },
+        "repo_72f088cd3e751b": {
+          "h": 84,
+          "w": 204,
+          "x": 3065,
+          "y": 288
+        },
+        "repo_80558938f1d193": {
+          "h": 84,
+          "w": 204,
+          "x": 2057,
+          "y": 288
+        },
+        "repo_81b842e84ca987": {
+          "h": 84,
+          "w": 225,
+          "x": 2688,
+          "y": 2
+        },
+        "repo_842edb2cdf4821": {
+          "h": 84,
+          "w": 204,
+          "x": 3317,
+          "y": 288
+        },
+        "repo_85405a409970fd": {
+          "h": 84,
+          "w": 204,
+          "x": 1301,
+          "y": 288
+        },
+        "repo_8c5967fd8486f3": {
+          "h": 84,
+          "w": 204,
+          "x": 2184,
+          "y": 4
+        },
+        "repo_8d811517fc4d9f": {
+          "h": 84,
+          "w": 204,
+          "x": 3569,
+          "y": 288
+        },
+        "repo_912efec0cf0391": {
+          "h": 84,
+          "w": 204,
+          "x": 1553,
+          "y": 288
+        },
+        "repo_9c10246fbced5f": {
+          "h": 84,
+          "w": 204,
+          "x": 3821,
+          "y": 288
+        },
+        "repo_ac1f18a5b5f4a6": {
+          "h": 84,
+          "w": 204,
+          "x": 0,
+          "y": 288
+        },
+        "repo_b6e874a3c0512e": {
+          "h": 84,
+          "w": 204,
+          "x": 4073,
+          "y": 288
+        },
+        "repo_d08e1ef517564f": {
+          "h": 84,
+          "w": 204,
+          "x": 2436,
+          "y": 2
+        },
+        "repo_f258b2ff05e6ce": {
+          "h": 84,
+          "w": 204,
+          "x": 1805,
+          "y": 288
+        },
+        "repo_f9d35d43770d39": {
+          "h": 84,
+          "w": 204,
+          "x": 0,
+          "y": 4
+        },
+        "repo_face2e61d73540": {
+          "h": 84,
+          "w": 204,
+          "x": 4325,
+          "y": 288
+        }
+      }
+    }
+  },
+  "knowledge": {
+    "connections": {
+      "repo_link_7587db5f78c4abbe": {
+        "from": "diagram:repository",
+        "id": "repo_link_7587db5f78c4abbe",
+        "label": "Project context",
+        "to": "doc:projeto"
+      },
+      "repo_link_d7131f17111cf5a8": {
+        "from": "diagram:repository",
+        "id": "repo_link_d7131f17111cf5a8",
+        "label": "Documentation",
+        "to": "doc:repository-architecture"
+      }
+    },
+    "documents": {
+      "README.md": {
+        "folder": "Repository",
+        "hash": "97c6ca0689c9f3d0b3e9f0cf59566dfaf2af249cba61d235c0d78e0dfc8fa4b5",
+        "slug": "projeto",
+        "sourceHash": "fe0f9b1fa27bf90e7077b98dddcc0d6e2f80f9bca9a4b5f888a5e126dd873e1b",
+        "title": "Projeto"
+      },
+      "docs/arquitetura.md": {
+        "folder": "Repository/docs",
+        "hash": "1c95da29a57358b3fd3354d88509c5c78ca9943968355e9814405a29cd4b7607",
+        "slug": "arquitetura",
+        "sourceHash": "144284fde95b1365ccb8b4f54a9e6d8205c4e1519f297505e77dff2e2d938492",
+        "title": "Arquitetura"
+      },
+      "docs/cenarios-experimentais.md": {
+        "folder": "Repository/docs",
+        "hash": "f8cb0c36b9ae758f1fb9d3f1afa87260f0cbbdff189519f482652e02281fbe45",
+        "slug": "cenarios-experimentais",
+        "sourceHash": "715424a2f2e45e1ee458972aced5ad19225f4e298ffeef40de73af8c45e871ed",
+        "title": "Cenarios Experimentais"
+      },
+      "docs/componentes.md": {
+        "folder": "Repository/docs",
+        "hash": "6db62fe9d60571ef92032da4f40e7c7386eb172d60fec911f49d5211f39cffc8",
+        "slug": "componentes",
+        "sourceHash": "31b71e46b7aea5d711474949feb844c7589805d4228beea2fe4732c31c8129cb",
+        "title": "Componentes"
+      },
+      "docs/contexto-negocio.md": {
+        "folder": "Repository/docs",
+        "hash": "8c453be52fe5e863106f582d300ae98b0047df2aef920dc2292c1c91a1752fd9",
+        "slug": "contexto-de-negocio",
+        "sourceHash": "abe2c987fff821a9a74305fb009a1201f407aca54a7dd02a1c722a8bf26b3401",
+        "title": "Contexto de Negocio"
+      },
+      "docs/contratos-http-task-02.md": {
+        "folder": "Repository/docs",
+        "hash": "8eb7507888f2ecf81433499d7522753d1d37725a7a378150556c0647b4b2eaf2",
+        "slug": "contratos-http-minimos-task-02",
+        "sourceHash": "dec9ba695c9ff899d1619900818c1e3d2b9803b0576c3653a5e21e08545ccf5b",
+        "title": "Contratos HTTP Minimos - Task 02"
+      },
+      "docs/execucao-experimentos.md": {
+        "folder": "Repository/docs",
+        "hash": "a97fc99a68156a337bb58d1236dcfdee820a6e8574dd1536c6230b9bcedf07bd",
+        "slug": "execucao-de-experimentos",
+        "sourceHash": "77ca20fe2af2997f6c78c88686e0d34b8ff9f60ac3a2b6c6ebab5668de831962",
+        "title": "Execucao de Experimentos"
+      },
+      "docs/metricas.md": {
+        "folder": "Repository/docs",
+        "hash": "d8497d5235eb74e02c72059803dc9c0192501c0e00824dafa6964dc1f8fe5e32",
+        "slug": "metricas",
+        "sourceHash": "c9b43195de77c685035685f986b7f8dfddabe101ed1b95785d3ca73543802a67",
+        "title": "Metricas"
+      },
+      "docs/processos.md": {
+        "folder": "Repository/docs",
+        "hash": "694927b33e6ec573fc7527d1bec430b728196e8d54d95b6200c66f0ceaa9756d",
+        "slug": "processos",
+        "sourceHash": "d44c9e787e8f9874d1b7aec433f3bae4afe35e8a9449af572bf9c5a661a0bebb",
+        "title": "Processos"
+      },
+      "docs/resultados.md": {
+        "folder": "Repository/docs",
+        "hash": "14a6523c4ae8bc75084cf4e417d51a5e5b51f00d54beb878172a5977084bbc92",
+        "slug": "resultados",
+        "sourceHash": "8c17ba6c768fd34ad8ba3712ef896b41500049c9f87cc07786d6c3227fbde904",
+        "title": "Resultados"
+      },
+      "prompts/checagem-conformidade.md": {
+        "folder": "Repository/prompts",
+        "hash": "ce01b3e35206f82f0a64b4fb70c220e18d70554d72f25466a71f625283ccc94c",
+        "slug": "checagem-de-conformidade",
+        "sourceHash": "dead107442e20b305672aec7dbb684d8113aebc4b337b041b0086aeddea758f6",
+        "title": "Checagem de Conformidade"
+      },
+      "prompts/executar-experimentos.md": {
+        "folder": "Repository/prompts",
+        "hash": "e29f667c5d93c4582a028aa7a8cbe93288d7db796d936c1dc13e9d4010eb99f7",
+        "slug": "executar-experimentos",
+        "sourceHash": "ae076c66c00857edbe5de2a8a8e7bb432290056d506d5f5f2b7513bcf1fe0cd8",
+        "title": "Executar Experimentos"
+      },
+      "prompts/gerar-arquitetura.md": {
+        "folder": "Repository/prompts",
+        "hash": "90ef1cba22f35f259eb94bf11c4e41d13adb619d08ececc9660ce7183d51c977",
+        "slug": "gerar-arquitetura",
+        "sourceHash": "d4b6b2b4a17a80738db7c6f419fbe657d4114d19b8e59172b2112b392bf2ab84",
+        "title": "Gerar Arquitetura"
+      },
+      "prompts/implementar-componente.md": {
+        "folder": "Repository/prompts",
+        "hash": "1199e34c695eb99bc6595b7c2372681bb1689e3ed3a43c607d5b267fe759ce25",
+        "slug": "implementar-componente",
+        "sourceHash": "bacb08e261ecde2899316e1b2af38c08fc6a8265270325565f718019d8b3426b",
+        "title": "Implementar Componente"
+      },
+      "prompts/prompt-mestre.md": {
+        "folder": "Repository/prompts",
+        "hash": "ca067483f33d4ae29f7afc223c1d9aab38fdbf36ed4612128c0c036b037f3e57",
+        "slug": "prompt-mestre",
+        "sourceHash": "99794e8a98db5ea4bcf49ce78e33057973052690be8ce1c8ae584f8ceacc3968",
+        "title": "Prompt Mestre"
+      },
+      "prompts/revisar-codigo.md": {
+        "folder": "Repository/prompts",
+        "hash": "5d96a80eb157a264ab9651381abd7887d72b1d725a8485561bcb3480cbe2dfbb",
+        "slug": "revisar-codigo",
+        "sourceHash": "d4771f96ea250a1a2fbd8f2b752859ee3ed74e06c045fc3b12cabc403d02b244",
+        "title": "Revisar Codigo"
+      },
+      "results/analysis/20260406T014554Z/report.md": {
+        "folder": "Repository/results/analysis/20260406T014554Z",
+        "hash": "e143f6d06680e811171ac365dac24a2a863524c144e2505820a297af64893276",
+        "slug": "analise-final-dos-resultados-experimentais",
+        "sourceHash": "3aa7432b0deb37ee6b71f55ee81a3b96ae00d25553246ff157f81f0ee618b903",
+        "title": "Analise Final dos Resultados Experimentais"
+      },
+      "results/analysis/20260406T014554Z/scenarios/cenario-01-operacao-normal/report.md": {
+        "folder": "Repository/results/analysis/20260406T014554Z",
+        "hash": "ef57fba5681a12f8da4db53420e7e25258975afa9cbd76721c326dedbcd21147",
+        "slug": "cenario-1-operacao-normal",
+        "sourceHash": "41ae134bab97bf14c5e762ca3e2f45452188360121f24cbd45ce86c445cc3bf5",
+        "title": "Cenario 1 - Operacao normal"
+      },
+      "results/analysis/20260406T014623Z/report.md": {
+        "folder": "Repository/results/analysis/20260406T014623Z",
+        "hash": "872d90f81ed3dae62aa4e2a73c3df00bc29af473eca0e2a0aa0b0d61018a64d0",
+        "slug": "analise-final-dos-resultados-experimentais-2",
+        "sourceHash": "af93f22f4b1f8a20937b095d1152383ba25acf0cce7ea067d76688bbb4d31700",
+        "title": "Analise Final dos Resultados Experimentais"
+      },
+      "results/analysis/20260406T014623Z/scenarios/cenario-01-operacao-normal/report.md": {
+        "folder": "Repository/results/analysis/20260406T014623Z",
+        "hash": "446219dbeb691fb41a2ca1792654f1784d5ee6c0a6e9b604cc26e51c3f31fa0a",
+        "slug": "cenario-1-operacao-normal-2",
+        "sourceHash": "2245aab99a1a8f4cbea92282afb7079d4d9a434a577a0eb093aceae91638e114",
+        "title": "Cenario 1 - Operacao normal"
+      },
+      "results/analysis/validation-check-abs/report.md": {
+        "folder": "Repository/results/analysis/validation-check-abs",
+        "hash": "31f1bdcddaadd7e6d56882502002bda6605433649e446f3dc2e879ef1ce8b29c",
+        "slug": "analise-final-dos-resultados-experimentais-3",
+        "sourceHash": "5cd3a868506674cf12066ec53c17f63ccdddd928bfddce95697368d847962b7a",
+        "title": "Analise Final dos Resultados Experimentais"
+      },
+      "results/analysis/validation-check-abs/scenarios/cenario-01-operacao-normal/report.md": {
+        "folder": "Repository/results/analysis/validation-check-abs",
+        "hash": "f79f6adefe9e707747d355354a5e5034feeeac0b61b2b7283f60b3ac6483c83e",
+        "slug": "cenario-1-operacao-normal-3",
+        "sourceHash": "2245aab99a1a8f4cbea92282afb7079d4d9a434a577a0eb093aceae91638e114",
+        "title": "Cenario 1 - Operacao normal"
+      },
+      "results/analysis/validation-check/report.md": {
+        "folder": "Repository/results/analysis/validation-check",
+        "hash": "843abba1cca6c3cd602dee155e361f349b1e2d34025b22b6b0fefa9286a3215b",
+        "slug": "analise-final-dos-resultados-experimentais-4",
+        "sourceHash": "c09b3cfb961c87847cff0dd06d1a7ce6836c37d74d183161904727a5453384c1",
+        "title": "Analise Final dos Resultados Experimentais"
+      },
+      "results/analysis/validation-check/scenarios/cenario-01-operacao-normal/report.md": {
+        "folder": "Repository/results/analysis/validation-check",
+        "hash": "0bac568f31b3b98326423df270f5e91af5697549497e0f39fa95a6062d1ab7d4",
+        "slug": "cenario-1-operacao-normal-4",
+        "sourceHash": "d23f27d350280258181fb00ecbed56f717f1e730ea0eda49c70900ee5fdb8fde",
+        "title": "Cenario 1 - Operacao normal"
+      },
+      "tasks/00-regras-gerais.md": {
+        "folder": "Repository/tasks",
+        "hash": "d1c301303d1380dad64aba5654aabcb53ddc60ca5f296d23363e990eb0d7ae8b",
+        "slug": "task-00-regras-gerais",
+        "sourceHash": "1ceea73fc5217770caac86651437a6e8847bfe16e40a181762f793ae93f40a5a",
+        "title": "Task 00 - Regras Gerais"
+      },
+      "tasks/01-bootstrap-repositorio.md": {
+        "folder": "Repository/tasks",
+        "hash": "524b78d25528af1fc91227cd13f6d45461ffc1dc9dbff33140c8240653b90055",
+        "slug": "task-01-bootstrap-repositorio",
+        "sourceHash": "c5ef7abb53f6fbcbc14215d873493f71880aa5f440d30665cecc02c5e5cf9454",
+        "title": "Task 01 - Bootstrap Repositorio"
+      },
+      "tasks/02-fluxo-transacional-minimo.md": {
+        "folder": "Repository/tasks",
+        "hash": "56bef06cce57638442cc65691dd185a3360ca14407f3edbdd7d95a2d350c7364",
+        "slug": "task-02-fluxo-transacional-minimo",
+        "sourceHash": "107e7ebe33b12d93f1248eae8c7befb252698f8a763dfd34f394370900f0a2e6",
+        "title": "Task 02 - Fluxo Transacional Minimo"
+      },
+      "tasks/03-observabilidade.md": {
+        "folder": "Repository/tasks",
+        "hash": "a63962125ca911ca0dbe99de64befa1a24834fd7f29785aa662f3aa904173f7d",
+        "slug": "task-03-observabilidade",
+        "sourceHash": "7f1905af38e2a277c1e81d71ab329f3cec6ce9b50b0f9dbef1fe8f7d956dec1e",
+        "title": "Task 03 - Observabilidade"
+      },
+      "tasks/04-twin-core.md": {
+        "folder": "Repository/tasks",
+        "hash": "bcd98f514b0339b7c0c09146c00cc901b17fdb1110907840d7bd0d16407a7bc8",
+        "slug": "task-04-twin-core",
+        "sourceHash": "3147d0c851a70d478244111cc06a1906568eb2282f062e32991c7852a94ff6e1",
+        "title": "Task 04 - Twin Core"
+      },
+      "tasks/05-mitigacao.md": {
+        "folder": "Repository/tasks",
+        "hash": "5f1bd223b86d3a6881e9cf9eaafc042c9a6802e38026ef32e44c6f6d035cfc36",
+        "slug": "task-05-mitigacao",
+        "sourceHash": "7a2358216c16ccee0a5b916d0c1a4dab6a3823d8e49058dda8d2880c0c641447",
+        "title": "Task 05 - Mitigacao"
+      },
+      "tasks/06-cenarios-experimentais.md": {
+        "folder": "Repository/tasks",
+        "hash": "0215b82c7753070ef8cb1e5b45801ec33471f689c36f4b80ab0d61f1598d6db0",
+        "slug": "task-06-cenarios-experimentais",
+        "sourceHash": "cf3a7137a327567de27e337e7b845f65c6ca13ad1608a08af69bd3ff185dda2c",
+        "title": "Task 06 - Cenarios Experimentais"
+      },
+      "tasks/07-analise-de-resultados.md": {
+        "folder": "Repository/tasks",
+        "hash": "08307c756a6ff06995cd898a950c05622b8c19ab74fd2d8ddeb99b66e5413543",
+        "slug": "task-07-analise-de-resultados",
+        "sourceHash": "4315f773b0152139d74758f2a067e7299e32f7eaf4f89571e23e5117944a0ceb",
+        "title": "Task 07 - Analise de Resultados"
+      }
+    },
+    "folders": {
+      "diagram:repository": "Architecture",
+      "doc:repository-architecture": "Architecture"
+    }
+  },
+  "labels": {
+    "repo_020e343a635897": {
+      "analysis": "socket",
+      "source": "socket"
+    },
+    "repo_04b34059d20f4c": {
+      "analysis": "csv",
+      "source": "csv"
+    },
+    "repo_228b92be80cca4": {
+      "analysis": "hashlib",
+      "source": "hashlib"
+    },
+    "repo_2fcd34cef6857e": {
+      "analysis": "directory",
+      "source": "directory"
+    },
+    "repo_325094c193669b": {
+      "analysis": "prometheus_client",
+      "source": "prometheus_client"
+    },
+    "repo_3b6b3187aafe2d": {
+      "analysis": "fastapi",
+      "source": "fastapi"
+    },
+    "repo_4e86cdef31d045": {
+      "analysis": "contextlib",
+      "source": "contextlib"
+    },
+    "repo_5ea8d3832eb84c": {
+      "analysis": "digital-twin",
+      "source": "digital-twin"
+    },
+    "repo_6b4f96c2fb39e9": {
+      "analysis": "httpx",
+      "source": "httpx"
+    },
+    "repo_72f088cd3e751b": {
+      "analysis": "subprocess",
+      "source": "subprocess"
+    },
+    "repo_80558938f1d193": {
+      "analysis": "datetime",
+      "source": "datetime"
+    },
+    "repo_81b842e84ca987": {
+      "analysis": "processing-core",
+      "source": "processing-core"
+    },
+    "repo_842edb2cdf4821": {
+      "analysis": "time",
+      "source": "time"
+    },
+    "repo_85405a409970fd": {
+      "analysis": "starlette",
+      "source": "starlette"
+    },
+    "repo_8c5967fd8486f3": {
+      "analysis": "scripts",
+      "source": "scripts"
+    },
+    "repo_8d811517fc4d9f": {
+      "analysis": "argparse",
+      "source": "argparse"
+    },
+    "repo_912efec0cf0391": {
+      "analysis": "logging",
+      "source": "logging"
+    },
+    "repo_9c10246fbced5f": {
+      "analysis": "uuid",
+      "source": "uuid"
+    },
+    "repo_ac1f18a5b5f4a6": {
+      "analysis": "k6",
+      "source": "k6"
+    },
+    "repo_b6e874a3c0512e": {
+      "analysis": "tempfile",
+      "source": "tempfile"
+    },
+    "repo_d08e1ef517564f": {
+      "analysis": "api-gateway",
+      "source": "api-gateway"
+    },
+    "repo_f258b2ff05e6ce": {
+      "analysis": "enum",
+      "source": "enum"
+    },
+    "repo_f9d35d43770d39": {
+      "analysis": "tools",
+      "source": "tools"
+    },
+    "repo_face2e61d73540": {
+      "analysis": "urllib",
+      "source": "urllib"
+    }
+  },
+  "layouts": {},
+  "presentation": {
+    "diagramTitle": "Overview — Digital-Twin-Pix",
+    "documentTitle": "Architecture — Digital-Twin-Pix",
+    "view": "dependencies"
+  },
+  "proposals": [],
+  "technologyChoices": {},
+  "version": 1
+}
