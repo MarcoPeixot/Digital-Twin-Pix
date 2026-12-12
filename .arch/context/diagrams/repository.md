@@ -1,0 +1,202 @@
+# Overview — Digital-Twin-Pix
+
+> Parte da arquitetura de “Digital-Twin-Pix” (visão completa em [ARCHITECTURE.md](../ARCHITECTURE.md)). Gerado pelo Joinlet: não edite à mão.
+
+`.arch/diagrams/repository.strukt.json` · 11 componentes, 5 conexões
+
+```json
+{
+  "$schema": "./strukt.schema.json",
+  "version": 1,
+  "style": {
+    "direction": "down",
+    "styleMode": "plain"
+  },
+  "nodes": [
+    {
+      "id": "repo_3b6b3187aafe2d",
+      "label": "fastapi",
+      "presentation": "card",
+      "icon": "si:fastapi",
+      "tech": "FastAPI",
+      "description": "fastapi · FastAPI"
+    },
+    {
+      "id": "repo_6b4f96c2fb39e9",
+      "label": "httpx",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "httpx"
+    },
+    {
+      "id": "repo_ac1f18a5b5f4a6",
+      "label": "k6",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "k6"
+    },
+    {
+      "id": "repo_325094c193669b",
+      "label": "prometheus_client",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "prometheus_client"
+    },
+    {
+      "id": "repo_8c5967fd8486f3",
+      "label": "scripts",
+      "presentation": "card",
+      "icon": "si:python",
+      "tech": "Python",
+      "description": "scripts · scripts · Python"
+    },
+    {
+      "id": "repo_d08e1ef517564f",
+      "label": "api-gateway",
+      "presentation": "card",
+      "icon": "si:openjdk",
+      "tech": "Java · Docker",
+      "description": "api-gateway · services/api-gateway · Java · Docker"
+    },
+    {
+      "id": "repo_5ea8d3832eb84c",
+      "label": "digital-twin",
+      "presentation": "card",
+      "icon": "si:fastapi",
+      "tech": "FastAPI · Python",
+      "description": "digital-twin · services/digital-twin · FastAPI · Python · Docker"
+    },
+    {
+      "id": "repo_2fcd34cef6857e",
+      "label": "directory",
+      "presentation": "card",
+      "icon": "si:openjdk",
+      "tech": "Java · Docker",
+      "description": "directory · services/directory · Java · Docker"
+    },
+    {
+      "id": "repo_81b842e84ca987",
+      "label": "processing-core",
+      "presentation": "card",
+      "icon": "si:openjdk",
+      "tech": "Java · Docker",
+      "description": "processing-core · services/processing-core · Java · Docker"
+    },
+    {
+      "id": "repo_85405a409970fd",
+      "label": "starlette",
+      "presentation": "card",
+      "icon": "plug",
+      "description": "starlette"
+    },
+    {
+      "id": "repo_f9d35d43770d39",
+      "label": "tools",
+      "presentation": "card",
+      "icon": "si:javascript",
+      "tech": "JavaScript",
+      "description": "tools · tools · JavaScript"
+    }
+  ],
+  "connections": [
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_325094c193669b",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_3b6b3187aafe2d",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_6b4f96c2fb39e9",
+      "label": "imports"
+    },
+    {
+      "from": "repo_5ea8d3832eb84c",
+      "to": "repo_85405a409970fd",
+      "label": "imports"
+    },
+    {
+      "from": "repo_f9d35d43770d39",
+      "to": "repo_ac1f18a5b5f4a6",
+      "label": "imports"
+    }
+  ]
+}
+```
+
+## Componentes
+
+| Componente | Tipo | Tecnologia | Descrição | Grupo |
+| --- | --- | --- | --- | --- |
+| fastapi (`repo_3b6b3187aafe2d`) | nó | FastAPI | fastapi · FastAPI | — |
+| httpx (`repo_6b4f96c2fb39e9`) | nó | — | httpx | — |
+| k6 (`repo_ac1f18a5b5f4a6`) | nó | — | k6 | — |
+| prometheus\_client (`repo_325094c193669b`) | nó | — | prometheus\_client | — |
+| scripts (`repo_8c5967fd8486f3`) | nó | Python | scripts · scripts · Python | — |
+| api-gateway (`repo_d08e1ef517564f`) | nó | Java · Docker | api-gateway · services/api-gateway · Java · Docker | — |
+| digital-twin (`repo_5ea8d3832eb84c`) | nó | FastAPI · Python | digital-twin · services/digital-twin · FastAPI · Python · Docker | — |
+| directory (`repo_2fcd34cef6857e`) | nó | Java · Docker | directory · services/directory · Java · Docker | — |
+| processing-core (`repo_81b842e84ca987`) | nó | Java · Docker | processing-core · services/processing-core · Java · Docker | — |
+| starlette (`repo_85405a409970fd`) | nó | — | starlette | — |
+| tools (`repo_f9d35d43770d39`) | nó | JavaScript | tools · tools · JavaScript | — |
+
+## Evidências no código
+
+- `edge:repo_5ea8d3832eb84c→repo_325094c193669b`: `services/digital-twin/main.py#L7` — trecho esperado: `prometheus_client`
+- `edge:repo_5ea8d3832eb84c→repo_3b6b3187aafe2d`: `services/digital-twin/main.py#L6` — trecho esperado: `fastapi`
+- `edge:repo_5ea8d3832eb84c→repo_6b4f96c2fb39e9`: `services/digital-twin/metrics_collector.py#L5` — trecho esperado: `httpx`
+- `edge:repo_5ea8d3832eb84c→repo_85405a409970fd`: `services/digital-twin/main.py#L8` — trecho esperado: `starlette.responses`
+- `edge:repo_f9d35d43770d39→repo_ac1f18a5b5f4a6`: `tools/load-generator/script.js#L1` — trecho esperado: `'k6/http'`
+- `repo_2fcd34cef6857e`: `services/directory/Dockerfile#L1` — trecho esperado: `FROM eclipse-temurin:21-jdk-alpine AS build`
+- `repo_2fcd34cef6857e`: `services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryApplication.java#L1` — trecho esperado: `package br.ufrj.cos.twin.directory;`
+- `repo_2fcd34cef6857e`: `services/directory/src/main/java/br/ufrj/cos/twin/directory/DirectoryExperimentSettings.java#L1` — trecho esperado: `package br.ufrj.cos.twin.directory;`
+- `repo_2fcd34cef6857e`: `services/directory/src/main/java/br/ufrj/cos/twin/directory/HealthController.java#L1` — trecho esperado: `package br.ufrj.cos.twin.directory;`
+- `repo_2fcd34cef6857e`: `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyController.java#L1` — trecho esperado: `package br.ufrj.cos.twin.directory;`
+- `repo_2fcd34cef6857e`: `services/directory/src/main/java/br/ufrj/cos/twin/directory/KeyLookupResponse.java#L1` — trecho esperado: `package br.ufrj.cos.twin.directory;`
+- `repo_325094c193669b`: `services/digital-twin/main.py#L7` — trecho esperado: `prometheus_client`
+- `repo_3b6b3187aafe2d`: `services/digital-twin/main.py#L6` — trecho esperado: `fastapi`
+- `repo_5ea8d3832eb84c`: `services/digital-twin/alert_store.py#L1` — trecho esperado: `from collections import deque`
+- `repo_5ea8d3832eb84c`: `services/digital-twin/Dockerfile#L1` — trecho esperado: `FROM python:3.12-slim`
+- `repo_5ea8d3832eb84c`: `services/digital-twin/health_engine.py#L1` — trecho esperado: `import logging`
+- `repo_5ea8d3832eb84c`: `services/digital-twin/main.py#L1` — trecho esperado: `import asyncio`
+- `repo_5ea8d3832eb84c`: `services/digital-twin/main.py#L6` — trecho esperado: `fastapi`
+- `repo_5ea8d3832eb84c`: `services/digital-twin/metrics_collector.py#L1` — trecho esperado: `import logging`
+- `repo_5ea8d3832eb84c`: `services/digital-twin/mitigation.py#L1` — trecho esperado: `import logging`
+- `repo_5ea8d3832eb84c`: `services/digital-twin/models.py#L1` — trecho esperado: `from dataclasses import dataclass, field`
+- `repo_6b4f96c2fb39e9`: `services/digital-twin/metrics_collector.py#L5` — trecho esperado: `httpx`
+- `repo_81b842e84ca987`: `services/processing-core/Dockerfile#L1` — trecho esperado: `FROM eclipse-temurin:21-jdk-alpine AS build`
+- `repo_81b842e84ca987`: `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/HealthController.java#L1` — trecho esperado: `package br.ufrj.cos.twin.processingcore;`
+- `repo_81b842e84ca987`: `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingCoreApplication.java#L1` — trecho esperado: `package br.ufrj.cos.twin.processingcore;`
+- `repo_81b842e84ca987`: `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessingExperimentSettings.java#L1` — trecho esperado: `package br.ufrj.cos.twin.processingcore;`
+- `repo_81b842e84ca987`: `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessRequest.java#L1` — trecho esperado: `package br.ufrj.cos.twin.processingcore;`
+- `repo_81b842e84ca987`: `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/ProcessResponse.java#L1` — trecho esperado: `package br.ufrj.cos.twin.processingcore;`
+- `repo_81b842e84ca987`: `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/Transaction.java#L1` — trecho esperado: `package br.ufrj.cos.twin.processingcore;`
+- `repo_81b842e84ca987`: `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionController.java#L1` — trecho esperado: `package br.ufrj.cos.twin.processingcore;`
+- `repo_81b842e84ca987`: `services/processing-core/src/main/java/br/ufrj/cos/twin/processingcore/TransactionRepository.java#L1` — trecho esperado: `package br.ufrj.cos.twin.processingcore;`
+- `repo_85405a409970fd`: `services/digital-twin/main.py#L8` — trecho esperado: `starlette.responses`
+- `repo_8c5967fd8486f3`: `scripts/analyze_results.py#L1` — trecho esperado: `#!/usr/bin/env python3`
+- `repo_8c5967fd8486f3`: `scripts/compare_runs.py#L1` — trecho esperado: `#!/usr/bin/env python3`
+- `repo_8c5967fd8486f3`: `scripts/run_experiment.py#L1` — trecho esperado: `#!/usr/bin/env python3`
+- `repo_ac1f18a5b5f4a6`: `tools/load-generator/script.js#L1` — trecho esperado: `'k6/http'`
+- `repo_ac1f18a5b5f4a6`: `tools/load-generator/script.js#L2` — trecho esperado: `'k6'`
+- `repo_d08e1ef517564f`: `services/api-gateway/Dockerfile#L1` — trecho esperado: `FROM eclipse-temurin:21-jdk-alpine AS build`
+- `repo_d08e1ef517564f`: `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/ApiGatewayApplication.java#L1` — trecho esperado: `package br.ufrj.cos.twin.apigateway;`
+- `repo_d08e1ef517564f`: `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/HealthController.java#L1` — trecho esperado: `package br.ufrj.cos.twin.apigateway;`
+- `repo_d08e1ef517564f`: `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionController.java#L1` — trecho esperado: `package br.ufrj.cos.twin.apigateway;`
+- `repo_d08e1ef517564f`: `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionRequest.java#L1` — trecho esperado: `package br.ufrj.cos.twin.apigateway;`
+- `repo_d08e1ef517564f`: `services/api-gateway/src/main/java/br/ufrj/cos/twin/apigateway/TransactionResponse.java#L1` — trecho esperado: `package br.ufrj.cos.twin.apigateway;`
+- `repo_f9d35d43770d39`: `tools/load-generator/script.js#L1` — trecho esperado: `import http from 'k6/http';`
+
+## Conexões
+
+| De | Para | Tipo | Rótulo |
+| --- | --- | --- | --- |
+| `repo_5ea8d3832eb84c` | `repo_325094c193669b` | `>` seta | imports |
+| `repo_5ea8d3832eb84c` | `repo_3b6b3187aafe2d` | `>` seta | imports |
+| `repo_5ea8d3832eb84c` | `repo_6b4f96c2fb39e9` | `>` seta | imports |
+| `repo_5ea8d3832eb84c` | `repo_85405a409970fd` | `>` seta | imports |
+| `repo_f9d35d43770d39` | `repo_ac1f18a5b5f4a6` | `>` seta | imports |

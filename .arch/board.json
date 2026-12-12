@@ -1,0 +1,326 @@
+{
+  "cards": [
+    {
+      "h": 200,
+      "id": "doc:projeto",
+      "kind": "doc",
+      "slug": "projeto",
+      "w": 280,
+      "x": 40,
+      "y": 40
+    },
+    {
+      "h": 200,
+      "id": "doc:arquitetura",
+      "kind": "doc",
+      "slug": "arquitetura",
+      "w": 280,
+      "x": 440,
+      "y": 40
+    },
+    {
+      "h": 200,
+      "id": "doc:cenarios-experimentais",
+      "kind": "doc",
+      "slug": "cenarios-experimentais",
+      "w": 280,
+      "x": 840,
+      "y": 40
+    },
+    {
+      "h": 200,
+      "id": "doc:componentes",
+      "kind": "doc",
+      "slug": "componentes",
+      "w": 280,
+      "x": 1240,
+      "y": 40
+    },
+    {
+      "h": 200,
+      "id": "doc:contexto-de-negocio",
+      "kind": "doc",
+      "slug": "contexto-de-negocio",
+      "w": 280,
+      "x": 40,
+      "y": 360
+    },
+    {
+      "h": 200,
+      "id": "doc:contratos-http-minimos-task-02",
+      "kind": "doc",
+      "slug": "contratos-http-minimos-task-02",
+      "w": 280,
+      "x": 440,
+      "y": 360
+    },
+    {
+      "h": 200,
+      "id": "doc:execucao-de-experimentos",
+      "kind": "doc",
+      "slug": "execucao-de-experimentos",
+      "w": 280,
+      "x": 840,
+      "y": 360
+    },
+    {
+      "h": 200,
+      "id": "doc:metricas",
+      "kind": "doc",
+      "slug": "metricas",
+      "w": 280,
+      "x": 1240,
+      "y": 360
+    },
+    {
+      "h": 200,
+      "id": "doc:processos",
+      "kind": "doc",
+      "slug": "processos",
+      "w": 280,
+      "x": 40,
+      "y": 680
+    },
+    {
+      "h": 200,
+      "id": "doc:resultados",
+      "kind": "doc",
+      "slug": "resultados",
+      "w": 280,
+      "x": 440,
+      "y": 680
+    },
+    {
+      "h": 200,
+      "id": "doc:checagem-de-conformidade",
+      "kind": "doc",
+      "slug": "checagem-de-conformidade",
+      "w": 280,
+      "x": 840,
+      "y": 680
+    },
+    {
+      "h": 200,
+      "id": "doc:executar-experimentos",
+      "kind": "doc",
+      "slug": "executar-experimentos",
+      "w": 280,
+      "x": 1240,
+      "y": 680
+    },
+    {
+      "h": 200,
+      "id": "doc:gerar-arquitetura",
+      "kind": "doc",
+      "slug": "gerar-arquitetura",
+      "w": 280,
+      "x": 40,
+      "y": 1000
+    },
+    {
+      "h": 200,
+      "id": "doc:implementar-componente",
+      "kind": "doc",
+      "slug": "implementar-componente",
+      "w": 280,
+      "x": 440,
+      "y": 1000
+    },
+    {
+      "h": 200,
+      "id": "doc:prompt-mestre",
+      "kind": "doc",
+      "slug": "prompt-mestre",
+      "w": 280,
+      "x": 840,
+      "y": 1000
+    },
+    {
+      "h": 200,
+      "id": "doc:revisar-codigo",
+      "kind": "doc",
+      "slug": "revisar-codigo",
+      "w": 280,
+      "x": 1240,
+      "y": 1000
+    },
+    {
+      "h": 200,
+      "id": "doc:analise-final-dos-resultados-experimentais",
+      "kind": "doc",
+      "slug": "analise-final-dos-resultados-experimentais",
+      "w": 280,
+      "x": 40,
+      "y": 1320
+    },
+    {
+      "h": 200,
+      "id": "doc:cenario-1-operacao-normal",
+      "kind": "doc",
+      "slug": "cenario-1-operacao-normal",
+      "w": 280,
+      "x": 440,
+      "y": 1320
+    },
+    {
+      "h": 200,
+      "id": "doc:analise-final-dos-resultados-experimentais-2",
+      "kind": "doc",
+      "slug": "analise-final-dos-resultados-experimentais-2",
+      "w": 280,
+      "x": 840,
+      "y": 1320
+    },
+    {
+      "h": 200,
+      "id": "doc:cenario-1-operacao-normal-2",
+      "kind": "doc",
+      "slug": "cenario-1-operacao-normal-2",
+      "w": 280,
+      "x": 1240,
+      "y": 1320
+    },
+    {
+      "h": 200,
+      "id": "doc:analise-final-dos-resultados-experimentais-3",
+      "kind": "doc",
+      "slug": "analise-final-dos-resultados-experimentais-3",
+      "w": 280,
+      "x": 40,
+      "y": 1640
+    },
+    {
+      "h": 200,
+      "id": "doc:cenario-1-operacao-normal-3",
+      "kind": "doc",
+      "slug": "cenario-1-operacao-normal-3",
+      "w": 280,
+      "x": 440,
+      "y": 1640
+    },
+    {
+      "h": 200,
+      "id": "doc:analise-final-dos-resultados-experimentais-4",
+      "kind": "doc",
+      "slug": "analise-final-dos-resultados-experimentais-4",
+      "w": 280,
+      "x": 840,
+      "y": 1640
+    },
+    {
+      "h": 200,
+      "id": "doc:cenario-1-operacao-normal-4",
+      "kind": "doc",
+      "slug": "cenario-1-operacao-normal-4",
+      "w": 280,
+      "x": 1240,
+      "y": 1640
+    },
+    {
+      "h": 200,
+      "id": "doc:task-00-regras-gerais",
+      "kind": "doc",
+      "slug": "task-00-regras-gerais",
+      "w": 280,
+      "x": 40,
+      "y": 1960
+    },
+    {
+      "h": 200,
+      "id": "doc:task-01-bootstrap-repositorio",
+      "kind": "doc",
+      "slug": "task-01-bootstrap-repositorio",
+      "w": 280,
+      "x": 440,
+      "y": 1960
+    },
+    {
+      "h": 200,
+      "id": "doc:task-02-fluxo-transacional-minimo",
+      "kind": "doc",
+      "slug": "task-02-fluxo-transacional-minimo",
+      "w": 280,
+      "x": 840,
+      "y": 1960
+    },
+    {
+      "h": 200,
+      "id": "doc:task-03-observabilidade",
+      "kind": "doc",
+      "slug": "task-03-observabilidade",
+      "w": 280,
+      "x": 1240,
+      "y": 1960
+    },
+    {
+      "h": 200,
+      "id": "doc:task-04-twin-core",
+      "kind": "doc",
+      "slug": "task-04-twin-core",
+      "w": 280,
+      "x": 40,
+      "y": 2280
+    },
+    {
+      "h": 200,
+      "id": "doc:task-05-mitigacao",
+      "kind": "doc",
+      "slug": "task-05-mitigacao",
+      "w": 280,
+      "x": 440,
+      "y": 2280
+    },
+    {
+      "h": 200,
+      "id": "doc:task-06-cenarios-experimentais",
+      "kind": "doc",
+      "slug": "task-06-cenarios-experimentais",
+      "w": 280,
+      "x": 840,
+      "y": 2280
+    },
+    {
+      "h": 200,
+      "id": "doc:task-07-analise-de-resultados",
+      "kind": "doc",
+      "slug": "task-07-analise-de-resultados",
+      "w": 280,
+      "x": 1240,
+      "y": 2280
+    },
+    {
+      "h": 200,
+      "id": "diagram:repository",
+      "kind": "diagram",
+      "slug": "repository",
+      "w": 280,
+      "x": 40,
+      "y": 2600
+    },
+    {
+      "h": 200,
+      "id": "doc:repository-architecture",
+      "kind": "doc",
+      "slug": "repository-architecture",
+      "w": 280,
+      "x": 440,
+      "y": 2600
+    }
+  ],
+  "connections": [
+    {
+      "from": "diagram:repository",
+      "id": "repo_link_d7131f17111cf5a8",
+      "label": "Documentation",
+      "to": "doc:repository-architecture"
+    },
+    {
+      "from": "diagram:repository",
+      "id": "repo_link_7587db5f78c4abbe",
+      "label": "Project context",
+      "to": "doc:projeto"
+    }
+  ],
+  "sections": [],
+  "version": 1
+}
