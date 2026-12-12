@@ -10,7 +10,7 @@ Os diagramas são JSON: cada item de `nodes` é um componente (com `type: "group
 
 ## Diagramas
 
-- [Overview — Digital-Twin-Pix](diagrams/repository.md): 24 componentes, 19 conexões
+- [Overview — Digital-Twin-Pix](diagrams/repository.md): 11 componentes, 5 conexões
 
 ## Documentos
 
